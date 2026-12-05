@@ -379,12 +379,17 @@ def extract_number(text):
 # ---- Part B: run the model's program with Python (the "tool") ----
 import signal, threading, math, fractions, decimal
 _SAFE_MODULES = {"math": math, "fractions": fractions, "decimal": decimal}
+try:
+    import sympy
+    _SAFE_MODULES["sympy"] = sympy                       # the model often solves equations with sympy
+except ImportError:
+    pass
 _SAFE_BUILTINS = {n: __builtins__[n] if isinstance(__builtins__, dict) else getattr(__builtins__, n)
                   for n in ("abs", "min", "max", "round", "sum", "range", "int", "float", "len", "pow", "divmod",
                             "list", "dict", "tuple", "set", "sorted", "enumerate", "zip", "map", "str", "bool",
                             "print", "any", "all", "reversed", "isinstance", "Exception", "ValueError",
                             "ZeroDivisionError")}
-_SAFE_BUILTINS["__import__"] = lambda name, *a, **k: _SAFE_MODULES[name]   # only math/fractions/decimal
+_SAFE_BUILTINS["__import__"] = lambda name, *a, **k: _SAFE_MODULES[name.split(".")[0]]   # only math/fractions/decimal/sympy
 
 
 def run_program(text, seconds=5):
@@ -459,6 +464,7 @@ for n, it in enumerate(MMLU, 1):
                   "out_tokens_direct": da["out_tokens"], "out_tokens_cot": cot["out_tokens"],
                   "thought_tokens_direct": da["thought_tokens"], "thought_tokens_cot": cot["thought_tokens"],
                   "latency_direct": da["latency_s"], "latency_cot": cot["latency_s"],
+                  "direct_showed_working": da["out_tokens"] > 5,   # asked for a letter only, but wrote working
                   "answer_cot": cot["text"]})
     if n % 10 == 0:
         print(f"  {n}/{len(MMLU)} questions | new calls: {CALLS['api']}, from cache: {CALLS['cached']}")
@@ -475,7 +481,8 @@ def slice_summary(df, mask, name):
             "out_tokens_direct": round(d["out_tokens_direct"].mean(), 1), "out_tokens_cot": round(d["out_tokens_cot"].mean(), 1),
             "thought_tokens_direct": round(d["thought_tokens_direct"].mean(), 1),
             "thought_tokens_cot": round(d["thought_tokens_cot"].mean(), 1),
-            "latency_direct_s": round(d["latency_direct"].mean(), 2), "latency_cot_s": round(d["latency_cot"].mean(), 2)}
+            "latency_direct_s": round(d["latency_direct"].mean(), 2), "latency_cot_s": round(d["latency_cot"].mean(), 2),
+            "direct_showed_working_pct": round(100 * d["direct_showed_working"].mean(), 1)}
 
 
 summaryA = pd.DataFrame([slice_summary(dfA, dfA.index == dfA.index, "All questions"),
@@ -486,6 +493,8 @@ summaryA = pd.DataFrame([slice_summary(dfA, dfA.index == dfA.index, "All questio
 summaryA.to_csv("expA_summary.csv", index=False)
 gain_total = int(dfA.correct_cot.sum() - dfA.correct_direct.sum())
 gain_eq = int(dfA[dfA.has_eq].correct_cot.sum() - dfA[dfA.has_eq].correct_direct.sum())
+print(f"Direct answers that wrote out working anyway: {int(dfA.direct_showed_working.sum())} "
+      f"(math-heavy: {int(dfA[dfA.group == 'math-heavy'].direct_showed_working.sum())}/50)")
 print(f"Net extra correct answers with CoT: {gain_total} (of which from questions with '=': {gain_eq})")
 if gain_total > 0:
     print(f"Share of CoT's gain that comes from '=' questions: {100 * gain_eq / gain_total:.0f}% (paper: up to 95% on MMLU)")
@@ -504,8 +513,8 @@ for i, d in enumerate(_s.delta_points):
     ax1.annotate(f"Δ {d:+.0f}", (i, max(_s.acc_direct.iloc[i], _s.acc_cot.iloc[i]) + 7), ha="center",
                  fontsize=10, fontweight="bold", color=GREEN if d > 0 else "black")
 ax1.set_xticks(x, [f"{s}\n(n={n})" for s, n in zip(_s.index, _s.n)], fontsize=9)
-ax1.set_ylim(0, 115); ax1.set_ylabel("Accuracy (%)"); ax1.set_title("Part A: where does CoT help?")
-ax1.legend(frameon=False, fontsize=8, loc="upper left", ncol=2); clean_axes(ax1)
+ax1.set_ylim(0, 118); ax1.set_ylabel("Accuracy (%)"); ax1.set_title("Part A: where does CoT help?")
+ax1.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2); clean_axes(ax1)
 _all = summaryA.set_index("slice").loc["All questions"]
 b = ax2.bar(["Direct answer", "Chain of thought"], [_all.out_tokens_direct, _all.out_tokens_cot], color=[GREY, BLUE])
 bar_labels(ax2, b); ax2.set_ylabel("Average output tokens per answer"); ax2.set_title("The cost of CoT"); clean_axes(ax2)

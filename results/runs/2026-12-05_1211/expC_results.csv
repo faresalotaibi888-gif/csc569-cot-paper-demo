@@ -1,0 +1,137 @@
+question,gold,setting,cites_correct,invalid_ids,words,out_tokens,thought_tokens,latency_s,answer
+What does the ECC require for backup and recovery management?,ECC 2-9,Direct answer,True,,40,80,0,2.33,"[ECC-2:2024 controls 2-9-1, 2-9-2, 2-9-3, and 2-9-4] The ECC requires that cybersecurity requirements for backup and recovery management be identified, documented, approved, implemented, periodically reviewed, and include minimum provisions for critical asset scope, quick recovery capabilities, and periodic effectiveness testing."
+What does the ECC require for backup and recovery management?,ECC 2-9,Chain of thought,True,,201,346,0,2.6,"**Step 1:** List the controls above that relate to the question.
+The controls relating to the ECC requirements for backup and recovery management are ECC-2:2024 controls 2-9-1, 2-9-2, 2-9-3, and 2-9-4.
+
+**Step 2:** Check what each one requires.
+- Control 2-9-1 requires that cybersecurity requirements for backup and recovery management within the entity are identified, documented, and approved.
+- Control 2-9-2 requires that these cybersecurity requirements are implemented.
+- Control 2-9-3 requires that the cybersecurity requirements include, as a minimum, the scope of backups covering critical technology and information assets, the ability to perform quick recovery of data and systems after cybersecurity incidents, and periodic testing for the effectiveness of backup recovery.
+- Control 2-9-4 requires that the implementation of these cybersecurity requirements is periodically reviewed.
+
+**Step 3:** Decide which control answers the question.
+Controls 2-9-1, 2-9-2, 2-9-3, and 2-9-4 collectively specify what the ECC requires for backup and recovery management.
+
+Final answer: ECC-2:2024 controls 2-9-1, 2-9-2, 2-9-3, and 2-9-4 require that cybersecurity requirements for backup and recovery management are identified, documented, approved, implemented, periodically reviewed, and include a defined scope of critical assets, the ability to quickly recover data and systems after incidents, and periodic testing of backup recovery effectiveness."
+What are the ECC requirements for penetration testing?,ECC 2-11,Direct answer,True,,42,79,0,1.51,"The ECC requirements for penetration testing are outlined in controls 2-11-1 (identifying, documenting, and approving requirements), 2-11-2 (implementing requirements), 2-11-3 (including minimum requirements for scope covering all externally provided services via the internet and periodic testing), and 2-11-4 (periodically reviewing the implementation)."
+What are the ECC requirements for penetration testing?,ECC 2-11,Chain of thought,True,,198,373,0,2.58,"Step 1: List the controls related to the ECC requirements for penetration testing from the provided list. These are ECC-2:2024 controls 2-11-1, 2-11-2, 2-11-3, and 2-11-4. (Control CCC-2:2024 control 2-10-P-1 applies specifically to Cloud Service Providers).
+
+Step 2: Check what each one requires:
+- Control 2-11-1 requires that cybersecurity requirements for penetration testing within the entity shall be identified, documented, and approved.
+- Control 2-11-2 requires that cybersecurity requirements for penetration testing within the entity shall be implemented.
+- Control 2-11-3 requires that cybersecurity requirements for penetration testing include at least the scope (covering all externally provided services via the Internet and their technical components, including infrastructure, websites, web applications, smartphone and tablet applications, email, and remote access) and conducting penetration tests periodically.
+- Control 2-11-4 requires that the implementation of cybersecurity requirements for penetration testing shall be periodically reviewed.
+
+Step 3: Decide which controls answer the question. The complete set of ECC requirements for penetration testing is covered by controls 2-11-1, 2-11-2, 2-11-3, and 2-11-4.
+
+Final answer: ECC-2:2024 controls 2-11-1, 2-11-2, 2-11-3, and 2-11-4 require that cybersecurity requirements for penetration testing be identified, documented, approved, implemented, periodically reviewed, and include specific minimum scope and periodic testing requirements."
+What must the cybersecurity awareness and training program cover?,ECC 1-10,Direct answer,True,,80,107,0,1.07,"Controls 1-10-3 and 1-10-4 state that the cybersecurity awareness program must cover how to protect the entity against the most important and latest cyber risks and threats (including secure handling of email services/phishing emails, mobile devices and storage media, Internet browsing, and social media), and provide specialized skills and necessary training classified in line with cybersecurity responsibilities for personnel in positions directly linked to cybersecurity (including cybersecurity department personnel, software/application development and IT asset personnel, and executive and supervisory positions)."
+What must the cybersecurity awareness and training program cover?,ECC 1-10,Chain of thought,True,,174,243,0,2.15,"Let's think step by step. 
+
+First, list which of the controls above relate to the question. 
+- Control 1-10-3 relates to the question as it specifies what the cybersecurity awareness program must include regarding cyber risks and threats.
+
+Second, check what each one requires. 
+- Control 1-10-3 requires the cybersecurity awareness program to include how to protect the entity against the most important and latest cyber risks and threats, specifically: secure handling of email services (including phishing emails), secure handling of mobile devices and storage media, secure Internet browsing, and secure usage of social media.
+
+Third, decide which control answers the question. 
+- Control 1-10-3 is the control that answers what the cybersecurity awareness program must cover concerning risks and threats.
+
+Final answer: [ECC-2:2024 control 1-10-3] The cybersecurity awareness program must include how to protect the entity against the most important and latest cyber risks and threats, specifically covering the secure handling of email services (especially phishing), secure handling of mobile devices and storage media, secure Internet browsing, and secure usage of social media."
+What does ECC require for protecting email?,ECC 2-4,Direct answer,True,,75,132,0,3.32,"ECC-2:2024 controls 2-4-1, 2-4-2, 2-4-3, and 2-4-4 require that cybersecurity requirements for protecting the entity's email service be identified, documented, approved, implemented (and periodically reviewed), and must include as a minimum: analyzing and filtering email messages (phishing and spam) using advanced techniques; multi-factor authentication for remote and webmail access; email archiving and backup; secure management and protection against Advanced Persistent Threats (APT); and validation of the entity's email service domains using SPF, DKIM, and DMARC."
+What does ECC require for protecting email?,ECC 2-4,Chain of thought,True,,167,296,0,2.28,"Step 1: List the controls related to the question. All controls under subdomain 2-4 Email Protection relate to the question (ECC-2:2024 controls 2-4-1, 2-4-2, 2-4-3, and 2-4-4).
+
+Step 2: Check what each one requires.
+- Control 2-4-1 requires cybersecurity requirements for email service protection to be identified, documented, and approved.
+- Control 2-4-2 requires cybersecurity requirements for email service protection to be implemented.
+- Control 2-4-3 requires specific minimum measures, including analyzing/filtering emails, multi-factor authentication, email archiving and backup, secure management against APTs, and domain validation using SPF, DKIM, and DMARC.
+- Control 2-4-4 requires the implementation of email cybersecurity requirements to be periodically reviewed.
+
+Step 3: Decide which control answers the question. Control 2-4-3 specifically details the minimum cybersecurity requirements for protecting the email service, while the other controls govern their identification, documentation, approval, implementation, and review.
+
+Final answer: ECC-2:2024 control 2-4-3 requires minimum email protection measures including email filtering, multi-factor authentication, archiving and backup, protection against APTs, and domain validation using SPF, DKIM, and DMARC."
+What are the ECC cryptography requirements?,ECC 2-8,Direct answer,True,,35,65,0,2.03,"Controls 2-8-1, 2-8-2, 2-8-3, and 2-8-4 require that cybersecurity requirements for cryptography shall be identified, documented, approved, implemented, periodically reviewed, and include at least the requirements in the National Cryptographic Standards published by the NCA."
+What are the ECC cryptography requirements?,ECC 2-8,Chain of thought,True,,214,357,0,1.94,"Step 1: List the controls related to cryptography requirements.
+- ECC-2:2024 control 2-8-1
+- ECC-2:2024 control 2-8-2
+- ECC-2:2024 control 2-8-3
+- ECC-2:2024 control 2-8-4
+
+Step 2: Check what each one requires.
+- Control 2-8-1 requires that cybersecurity requirements for cryptography within the entity shall be identified, documented, and approved.
+- Control 2-8-2 requires that cybersecurity requirements for cryptography within the entity shall be implemented.
+- Control 2-8-3 requires that cybersecurity requirements for cryptography shall include at least the requirements in the National Cryptographic Standards, published by NCA, covering approved cryptographic systems and solutions standards, secure management of cryptographic keys, and encryption of data in-transit and at-rest based on classification, sensitivity, risk assessment, and relevant regulations.
+- Control 2-8-4 requires that the implementation of cybersecurity requirements for cryptography within the entity shall be periodically reviewed.
+
+Step 3: Decide which control answers the question.
+Control 2-8-3 specifically details what the cybersecurity requirements for cryptography shall include (National Cryptographic Standards, approved solutions, key management, and data encryption).
+
+Final answer: ECC-2:2024 control 2-8-3 states that cryptography requirements shall include at least the National Cryptographic Standards published by NCA, covering approved cryptographic systems and solutions standards, secure management of cryptographic keys, and encryption of data in-transit and at-rest based on data sensitivity, classification, risk assessment, and regulatory requirements."
+What cybersecurity requirements apply to contracts with third parties?,ECC 4-1,Direct answer,True,,90,121,0,4.61,"Based on the provided controls, contracts and agreements with third parties shall have their cybersecurity requirements identified, documented, and approved (4-1-1); must include clauses for non-disclosure, secure data removal, incident communication procedures, and the application of the entity's and relevant regulatory cybersecurity requirements (4-1-2); and for those providing IT or cybersecurity outsourcing or managed services, must include conducting a cybersecurity risk assessment with risk mitigation controls before signing and ensuring that remote-access cybersecurity managed service centers for monitoring and operations are fully located in the Kingdom of Saudi Arabia (4-1-3)."
+What cybersecurity requirements apply to contracts with third parties?,ECC 4-1,Chain of thought,True,,254,429,0,3.29,"Step 1: The controls related to the question about cybersecurity requirements for contracts and agreements with third parties are control 4-1-1, control 4-1-2, and control 4-1-3.
+
+Step 2: 
+- Control 4-1-1 requires that cybersecurity requirements for the entity’s contracts and agreements with third parties shall be identified, documented, and approved.
+- Control 4-1-2 requires that contracts and agreements with third parties, which may affect the entity's data or services, must include as a minimum: non-disclosure and secure data removal clauses (4.1.2.1), cybersecurity incident communication procedures (4.1.2.2), and the obligation to apply the entity's cybersecurity requirements, policies, and relevant legislative/regulatory requirements (4.1.2.3).
+- Control 4-1-3 requires that contracts with third parties providing IT or cybersecurity outsourcing or managed services must include conducting a cybersecurity risk assessment and ensuring risk mitigation controls are available before signing (4.1.3.1), and ensuring that cybersecurity managed service centers for monitoring and operations using remote access are fully located in the Kingdom of Saudi Arabia (4.1.3.2).
+
+Step 3: All three controls (4-1-1, 4-1-2, and 4-1-3) collectively answer the question by detailing how requirements must be identified, documented, and approved, what minimum clauses must be included for general third parties, and what specific requirements apply to IT/cybersecurity outsourcing and managed services.
+
+Final answer: [ECC-2:2024 controls 4-1-1, 4-1-2, and 4-1-3] Third-party contracts must have identified, documented, and approved cybersecurity requirements, include minimum provisions for data protection, incident communication, and policy compliance, and—for IT/cybersecurity outsourcing or managed services—include risk assessments and ensure remote monitoring/operations centers are fully located in the Kingdom of Saudi Arabia."
+What does ECC say about using cloud computing and hosting services?,ECC 4-2,Direct answer,True,,49,87,0,1.92,"ECC-2:2024 controls 4-2-1, 4-2-2, 4-2-3, and 4-2-4 state that cybersecurity requirements for the use of cloud computing and hosting services must be identified, documented, approved, implemented, periodically reviewed, and include specific minimum measures for data protection, data return, and environment separation in accordance with relevant legislative and regulatory requirements."
+What does ECC say about using cloud computing and hosting services?,ECC 4-2,Chain of thought,True,,213,362,0,2.05,"Step 1: List the controls above that relate to the question.
+The controls that relate to using cloud computing and hosting services are ECC-2:2024 controls 4-2-1, 4-2-2, 4-2-3, and 4-2-4.
+
+Step 2: Check what each one requires.
+- Control 4-2-1 requires that cybersecurity requirements for the use of cloud computing and hosting services are identified, documented, and approved.
+- Control 4-2-2 requires that cybersecurity requirements for cloud computing and hosting services within the entity are implemented.
+- Control 4-2-3 requires that cybersecurity requirements include specific minimums, such as the protection and return of the entity's data based on its classification level and the separation of the entity's environment from other entities' environments.
+- Control 4-2-4 requires that cybersecurity requirements for cloud computing and hosting services are periodically reviewed.
+
+Step 3: Decide which control answers the question.
+Controls 4-2-1, 4-2-2, 4-2-3, and 4-2-4 together outline what ECC says regarding the identification, documentation, approval, implementation, specific minimum contents (like data protection and environmental separation), and periodic review of cybersecurity requirements for using cloud computing and hosting services.
+
+Final answer: ECC-2:2024 controls 4-2-1, 4-2-2, 4-2-3, and 4-2-4 require that cybersecurity requirements for using cloud computing and hosting services be identified, documented, approved, implemented, periodically reviewed, and include minimum safeguards such as data protection and environment separation."
+What are the ECC requirements for cybersecurity event logs and monitoring?,ECC 2-12,Direct answer,True,,115,163,0,1.21,"Based on the provided controls, the ECC requirements for cybersecurity event logs and monitoring are:
+
+- **2-12-1:** Cybersecurity requirements for cybersecurity event logs and monitoring management within the entity shall be identified, documented, and approved.
+- **2-12-2:** Cybersecurity requirements for cybersecurity event logs and monitoring management within the entity shall be implemented.
+- **2-12-3:** Cybersecurity requirements for cybersecurity event logs and monitoring management shall include the activation of logs for critical assets and privileged/remote accounts, identification of SIEM techniques for log collection, continuous log monitoring, and a minimum log retention period of 12 months.
+- **2-12-4:** The implementation of cybersecurity requirements for cybersecurity event logs and monitoring management within the entity shall be periodically reviewed."
+What are the ECC requirements for cybersecurity event logs and monitoring?,ECC 2-12,Chain of thought,True,,214,384,0,2.64,"Step 1: List the controls above that relate to the question.
+The relevant controls addressing the ECC requirements for cybersecurity event logs and monitoring management are ECC-2:2024 control 2-12-1, 2-12-2, 2-12-3, and 2-12-4.
+
+Step 2: Check what each one requires.
+- Control 2-12-1 requires that cybersecurity requirements for cybersecurity event logs and monitoring management within the entity shall be identified, documented, and approved.
+- Control 2-12-2 requires that these requirements shall be implemented.
+- Control 2-12-3 requires that these requirements include: activation of logs for critical information assets; activation of logs for critical/privileged accounts and remote access; identification of SIEM techniques for log collection; continuous monitoring of logs; and a retention period of at least 12 months.
+- Control 2-12-4 requires that the implementation of these requirements shall be periodically reviewed.
+
+Step 3: Decide which control answers the question.
+The comprehensive set of ECC controls (2-12-1, 2-12-2, 2-12-3, and 2-12-4) collectively define the complete ECC requirements for cybersecurity event logs and monitoring management.
+
+Final answer: ECC-2:2024 controls 2-12-1, 2-12-2, 2-12-3, and 2-12-4 require that cybersecurity event logs and monitoring management requirements are identified, documented, approved, implemented, periodically reviewed, and include specific minimums such as log activation for critical assets and privileged accounts, SIEM collection, continuous monitoring, and at least 12 months of log retention."
+"Under CCC, what must a cloud service provider do for vulnerability management?",CCC 2-9,Direct answer,True,,56,82,0,2.37,"Under CCC-2:2024 control 2-9-P-1, the Cloud Service Provider (CSP) must assess and remediate vulnerabilities on external components of the Cloud Technology Stack at least once every month (and at least once every three months for internal components) and notify Cloud Service Tenants (CSTs) of identified vulnerabilities that may affect them, along with the safeguards in place."
+"Under CCC, what must a cloud service provider do for vulnerability management?",CCC 2-9,Chain of thought,True,,158,279,0,1.8,"Step 1: List the controls related to the question.
+The control related to vulnerability management for Cloud Service Providers (CSP) is [CCC-2:2024 control 2-9-P-1].
+
+Step 2: Check what each one requires.
+- [CCC-2:2024 control 2-9-P-1] requires the CSP to cover additional subcontrols for vulnerability management, specifically:
+  - 2-9-P-1-1: Assessing and remediating vulnerabilities on external components of the Cloud Technology Stack at least once every month, and at least once every three months for internal components.
+  - 2-9-P-1-2: Notifying CSTs of identified vulnerabilities that may affect them and the safeguards in place.
+
+Step 3: Decide which control answers the question.
+Control [CCC-2:2024 control 2-9-P-1] answers the question.
+
+Final answer: [CCC-2:2024 control 2-9-P-1] A cloud service provider must assess and remediate vulnerabilities on external components of the Cloud Technology Stack at least once every month (and internal components at least once every three months), and notify CSTs of identified vulnerabilities that may affect them along with the safeguards in place."
+"Under CCC, what are a cloud tenant's obligations for identity and access management?",CCC 2-2,Direct answer,True,,55,79,0,1.45,"Control 2-2-T-1: In addition to Subcontrols in the ECC control 2-2-3, the CST shall cover additional identity and access management subcontrols as a minimum, including cloud credential lifecycle management, confidentiality of user identification and access rights, secure session management, multi-factor authentication for privileged cloud users, and a formal process to detect and prevent unauthorized access."
+"Under CCC, what are a cloud tenant's obligations for identity and access management?",CCC 2-2,Chain of thought,True,,186,302,0,1.98,"Step 1: List the controls above that relate to the question.
+The controls that relate to the question are CCC-2:2024 control 2-2-T-1 (along with its subcontrols 2-2-T-1-1 through 2-2-T-1-5).
+
+Step 2: Check what each one requires.
+Control 2-2-T-1 requires the Cloud Service Tenant (CST) to cover additional subcontrols for identity and access management requirements as a minimum, which include: identity and access management for all cloud credentials along their full lifecycle; confidentiality of cloud user identification, credential, and access rights information; secure session management (including authenticity, lockout, and timeout); multi-factor authentication for privileged cloud users; and a formal process to detect and prevent unauthorized access to the cloud.
+
+Step 3: Decide which control answers the question.
+CCC-2:2024 control 2-2-T-1 directly specifies the cloud tenant's obligations for identity and access management.
+
+Final answer: CCC-2:2024 control 2-2-T-1 requires the Cloud Service Tenant to cover identity and access management along the full lifecycle of cloud credentials, ensure the confidentiality of cloud user identification, credentials, and access rights, implement secure session management, enforce multi-factor authentication for privileged users, and maintain a formal process to detect and prevent unauthorized cloud access."

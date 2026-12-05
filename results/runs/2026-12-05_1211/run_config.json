@@ -1,0 +1,28 @@
+{
+  "run_id": "2026-12-05_1211",
+  "model": "gemini-3.5-flash-lite",
+  "thinking_level": "MINIMAL",
+  "temperature": null,
+  "seed": 7,
+  "mmlu_math_subjects": [
+    "elementary_mathematics",
+    "high_school_mathematics",
+    "high_school_statistics",
+    "high_school_physics",
+    "college_mathematics"
+  ],
+  "mmlu_nonmath_subjects": [
+    "high_school_world_history",
+    "philosophy",
+    "sociology",
+    "world_religions",
+    "high_school_government_and_politics"
+  ],
+  "n_mmlu": 100,
+  "n_gsm8k": 30,
+  "n_nca": 10,
+  "api_calls": {
+    "api": 310,
+    "cached": 0
+  }
+}

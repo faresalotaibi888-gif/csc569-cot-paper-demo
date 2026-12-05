@@ -97,6 +97,7 @@ assert en("12 + 3 = 15\nFinal answer: 1,250") == 1250 and en("Final answer: $42.
 assert fp("reasoning\nFinal answer: 2-2-3 requires MFA") == "2-2-3 requires MFA"
 assert rp("```python\nanswer = 54 / 6\n```") == (9.0, None)
 assert rp("```python\nimport os\nanswer=1\n```")[0] is None          # blocked module
+assert rp("```python\nfrom sympy import symbols, Eq, solve\nC = symbols(\"C\")\nanswer = solve(Eq(C + 25, 45), C)[0]\n```") == (20.0, None)
 assert rp("```python\nwhile True: pass\n```", seconds=1)[1].startswith("TimeoutError")
 res = []
 t = threading.Thread(target=lambda: res.append(rp("```python\nanswer = 2 ** 10\n```"))); t.start(); t.join()

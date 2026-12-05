@@ -1,0 +1,3 @@
+setting,n,cites_correct,answers_with_invalid_ids,words,out_tokens,thought_tokens,latency_s
+Direct answer,10,100.0,0.0,63.7,99.5,0.0,2.2
+Chain of thought,10,100.0,0.0,197.9,337.1,0.0,2.3

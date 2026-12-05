@@ -1,0 +1,6 @@
+slice,n,acc_direct,acc_cot,delta_points,out_tokens_direct,out_tokens_cot,thought_tokens_direct,thought_tokens_cot,latency_direct_s,latency_cot_s,direct_showed_working_pct
+All questions,100,90.0,95.0,5.0,49.9,333.7,0.0,0.0,1.89,2.67,15.0
+Math-heavy subjects,50,84.0,92.0,8.0,98.8,399.7,0.0,0.0,1.79,2.61,30.0
+Non-math subjects,50,96.0,98.0,2.0,1.0,267.7,0.0,0.0,1.99,2.72,0.0
+"With ""=""",38,81.6,92.1,10.5,129.7,434.8,0.0,0.0,1.83,2.74,39.5
+"Without ""=""",62,95.2,96.8,1.6,1.0,271.7,0.0,0.0,1.93,2.63,0.0

@@ -1,0 +1,4 @@
+setting,n,accuracy,out_tokens,thought_tokens,latency_s,tool_errors
+Direct answer,30,73.3,2.4,0.0,1.9,0
+Chain of thought,30,100.0,130.5,0.0,1.6,0
+Python tool,30,96.7,82.2,0.0,2.1,0

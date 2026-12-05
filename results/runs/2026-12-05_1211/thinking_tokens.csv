@@ -1,0 +1,8 @@
+part,setting,avg_thought_tokens,max_thought_tokens,avg_output_tokens
+A (MMLU),Direct answer,0.0,0,49.9
+A (MMLU),Chain of thought,0.0,0,333.7
+B (GSM8K),Direct answer,0.0,0,2.4
+B (GSM8K),Chain of thought,0.0,0,130.5
+B (GSM8K),Python tool,0.0,0,82.2
+C (NCA),Direct answer,0.0,0,99.5
+C (NCA),Chain of thought,0.0,0,337.1

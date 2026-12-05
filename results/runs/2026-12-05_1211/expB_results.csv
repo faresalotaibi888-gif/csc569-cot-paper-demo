@@ -1,0 +1,620 @@
+id,setting,gold,pred,correct,tool_error,out_tokens,thought_tokens,latency_s,output
+gsm8k-76,Direct answer,5.0,36.0,False,,2,0,3.8,36
+gsm8k-76,Chain of thought,5.0,5.0,True,,253,0,1.58,"To find out how many bags of dog food Cecilia will use in the first year, let's break down the calculations step by step:
+
+First, determine the total number of days in the first year (365 days).
+Calculate the number of days the puppy eats 1 cup of dog food (180 days).
+Calculate the remaining days in the first year where the puppy eats 2 cups of dog food (365 days - 180 days = 185 days).
+Calculate the total cups of dog food needed for the first 180 days (180 days * 1 cup/day = 180 cups).
+Calculate the total cups of dog food needed for the remaining days of the year (185 days * 2 cups/day = 370 cups).
+Calculate the total cups of dog food needed for the entire first year (180 cups + 370 cups = 550 cups).
+Calculate the total number of bags of dog food needed by dividing the total cups by the number of cups per bag (550 cups / 110 cups/bag = 5 bags).
+
+Final answer: 5"
+gsm8k-76,Python tool,5.0,5.0,True,,149,0,2.01,"```python
+days_in_year = 365
+days_at_one_cup = 180
+cups_per_day_phase1 = 1
+cups_per_day_phase2 = 2
+
+cups_phase1 = days_at_one_cup * cups_per_day_phase1
+days_phase2 = days_in_year - days_at_one_cup
+cups_phase2 = days_phase2 * cups_per_day_phase2
+
+total_cups = cups_phase1 + cups_phase2
+cups_per_bag = 110
+
+answer = total_cups / cups_per_bag
+```"
+gsm8k-98,Direct answer,5.0,5.0,True,,1,0,1.98,5
+gsm8k-98,Chain of thought,5.0,5.0,True,,173,0,1.96,"To find out how many cars drove through the traffic jam in the first 15 minutes, let's break down the information step by step.
+
+1. Find the total number of cars that were originally on the motorway: 30
+2. Find the number of cars that took an exit to avoid the traffic jam: 5
+3. Calculate the number of cars that actually stayed in the traffic jam and drove through: 30 - 5 = 25
+4. Find the number of cars that drove through in the remaining 15 minutes: 20
+5. Calculate the number of cars that drove through in the first 15 minutes by subtracting the cars that drove through in the remaining time from the total cars that drove through: 25 - 20 = 5
+
+Final answer: 5"
+gsm8k-98,Python tool,5.0,5.0,True,,63,0,2.63,"```python
+total_cars = 30
+cars_exited = 5
+cars_second_period = 20
+
+cars_remaining_in_line = total_cars - cars_exited
+answer = cars_remaining_in_line - cars_second_period
+```"
+gsm8k-118,Direct answer,4.0,4.0,True,,1,0,3.82,4
+gsm8k-118,Chain of thought,4.0,4.0,True,,148,0,0.98,"Step 1: Calculate the number of vehicles in the containers counted on the first day by multiplying the number of containers (2) by the number of vehicles per container (5).
+2 * 5 = 10
+
+Step 2: Calculate the number of new vehicles that arrived on the second day by subtracting the first day's vehicle total (10) from the new total number of vehicles (30).
+30 - 10 = 20
+
+Step 3: Calculate the number of containers imported on the second day by dividing the number of new vehicles (20) by the number of vehicles per container (5).
+20 / 5 = 4
+
+Final answer: 4"
+gsm8k-118,Python tool,4.0,4.0,True,,66,0,1.84,"```python
+initial_containers = 2
+vehicles_per_container = 5
+initial_vehicles = initial_containers * vehicles_per_container
+
+total_vehicles = 30
+new_vehicles = total_vehicles - initial_vehicles
+
+answer = new_vehicles // vehicles_per_container
+```"
+gsm8k-121,Direct answer,27.0,31.0,False,,2,0,0.67,31
+gsm8k-121,Chain of thought,27.0,27.0,True,,102,0,2.6,"To find the total number of fruits, let's calculate the amount of each fruit step by step.
+
+Morisette's apples = 5
+Morisette's oranges = 8
+Kael's apples = 5 * 2
+Kael's oranges = 8 / 2
+Total apples = 5 + 10
+Total oranges = 8 + 4
+Total fruits = 15 + 12
+
+Final answer: 27"
+gsm8k-121,Python tool,27.0,27.0,True,,100,0,4.56,"```python
+morisette_apples = 5
+morisette_oranges = 8
+
+kael_apples = morisette_apples * 2
+kael_oranges = morisette_oranges / 2
+
+total_apples = morisette_apples + kael_apples
+total_oranges = morisette_oranges + kael_oranges
+
+answer = int(total_apples + total_oranges)
+```"
+gsm8k-126,Direct answer,82.0,82.0,True,,2,0,1.28,82
+gsm8k-126,Chain of thought,82.0,82.0,True,,75,0,1.31,"Step 1: Calculate the number of fish sausages Dylan bought by adding 6 to the number of chicken sausages (38 + 6 = 44).
+Step 2: Calculate the total number of sausages Dylan bought by adding the chicken sausages and the fish sausages together (38 + 44 = 82).
+
+Final answer: 82"
+gsm8k-126,Python tool,82.0,82.0,True,,38,0,1.69,"```python
+chicken_sausages = 38
+fish_sausages = chicken_sausages + 6
+answer = chicken_sausages + fish_sausages
+```"
+gsm8k-143,Direct answer,16.0,16.4,False,,5,0,1.35,16.40
+gsm8k-143,Chain of thought,16.0,16.0,True,,234,0,2.49,"To find the total cost, we need to identify which items are food and which are nonfood items, calculate the tax on the nonfood items, and add everything together.
+
+Step 1: Identify the items and their prices.
+Milk: $2 (Food)
+Eggs: $3 (Food)
+Light bulbs: $3 (Nonfood)
+Cups: $3 (Nonfood)
+Roach traps: $4 (Nonfood)
+
+Step 2: Calculate the subtotal for food items.
+Food subtotal = 2 + 3 = 5
+
+Step 3: Calculate the subtotal for nonfood items.
+Nonfood subtotal = 3 + 3 + 4 = 10
+
+Step 4: Calculate the tax on the nonfood items (10% of $10).
+Tax = 10 * 0.10 = 1
+
+Step 5: Calculate the final total cost (Food subtotal + Nonfood subtotal + Tax).
+Final total = 5 + 10 + 1 = 16
+
+Final answer: 16"
+gsm8k-143,Python tool,16.0,16.0,True,,123,0,2.57,"```python
+milk = 2  # food
+eggs = 3  # food
+light_bulbs = 3  # nonfood
+cups = 3  # nonfood
+roach_traps = 4  # nonfood
+
+food_total = milk + eggs
+nonfood_total = light_bulbs + cups + roach_traps
+
+tax_rate = 0.10
+nonfood_with_tax = nonfood_total * (1 + tax_rate)
+
+answer = food_total + nonfood_with_tax
+```"
+gsm8k-148,Direct answer,30.0,30.0,True,,2,0,1.68,30
+gsm8k-148,Chain of thought,30.0,30.0,True,,96,0,0.87,"Cost of the child ticket = $10
+Cost of the adult ticket = $12
+Total cost of tickets = 10 + 12
+Total cost of tickets = $22
+Amount of change received = $8
+Total money given to the cashier = Total cost of tickets + Change received
+Total money given to the cashier = 22 + 8
+Total money given to the cashier = $30
+
+Final answer: 30"
+gsm8k-148,Python tool,30.0,30.0,True,,45,0,2.02,"```python
+adult_ticket = 12
+child_ticket = 10
+change = 8
+
+total_cost = adult_ticket + child_ticket
+answer = total_cost + change
+```"
+gsm8k-176,Direct answer,100.0,100.0,True,,3,0,1.96,100
+gsm8k-176,Chain of thought,100.0,100.0,True,,106,0,1.74,"To find the number of girls on the Chinese team, let's break down the given information step by step.
+
+Total number of Asians in the race = 240
+Number of Japanese participants = 80
+Number of Chinese participants = 240 - 80 = 160
+Number of boys on the Chinese team = 60
+Number of girls on the Chinese team = 160 - 60 = 100
+
+Final answer: 100"
+gsm8k-176,Python tool,100.0,100.0,True,,53,0,2.03,"```python
+total_asians = 240
+japanese = 80
+chinese = total_asians - japanese
+
+boys_chinese = 60
+girls_chinese = chinese - boys_chinese
+
+answer = girls_chinese
+```"
+gsm8k-185,Direct answer,30.0,30.0,True,,2,0,3.76,30
+gsm8k-185,Chain of thought,30.0,30.0,True,,83,0,2.09,"Jenna's mom picked 20 apples.
+Jenna picked half as many apples as her mom, which is 20 / 2 = 10 apples.
+To find the total number of apples they both picked, we add Jenna's apples and her mom's apples together: 20 + 10 = 30 apples.
+
+Final answer: 30"
+gsm8k-185,Python tool,30.0,30.0,True,,42,0,0.73,"```python
+moms_apples = 20
+jennas_apples = moms_apples / 2
+answer = int(moms_apples + jennas_apples)
+```"
+gsm8k-192,Direct answer,91.0,91.0,True,,2,0,0.99,91
+gsm8k-192,Chain of thought,91.0,91.0,True,,159,0,2.49,"Let's calculate the number of trees Tom has left step by step.
+
+Starting trees = 50
+Net trees planted per year = 10 (planted) - 2 (chopped down) = 8 trees per year
+Number of years = 10 years
+Trees added over 10 years = 8 * 10 = 80 trees
+Total trees before the disease/death = 50 + 80 = 130 trees
+Percentage of trees that die = 30%
+Number of trees that die = 130 * 0.30 = 39 trees
+Trees left after death = 130 - 39 = 91 trees
+
+Final answer: 91"
+gsm8k-192,Python tool,91.0,91.0,True,,45,0,1.29,"```python
+trees = 50
+years = 10
+
+for _ in range(years):
+    trees += 10 - 2
+
+trees *= 0.7
+answer = trees
+```"
+gsm8k-253,Direct answer,18.0,18.0,True,,2,0,2.95,18
+gsm8k-253,Chain of thought,18.0,18.0,True,,48,0,0.68,"Starting floor = 3
+Multiply the starting floor by 4: 4 * 3 = 12
+Add 6 to that result: 12 + 6 = 18
+
+Final answer: 18"
+gsm8k-253,Python tool,18.0,18.0,True,,24,0,2.0,"```python
+starting_floor = 3
+answer = (4 * starting_floor) + 6
+```"
+gsm8k-308,Direct answer,6.0,6.0,True,,1,0,1.32,6
+gsm8k-308,Chain of thought,6.0,6.0,True,,72,0,1.65,"Savings per tub of ice cream = $13 - $11 = $2
+Savings for 2 tubs of ice cream = 2 * $2 = $4
+Savings for 4 packets of milk = 4 * $0.5 = $2
+Total savings = $4 + $2 = $6
+
+Final answer: $6"
+gsm8k-308,Python tool,6.0,6.0,True,,93,0,2.27,"```python
+ice_cream_original = 13
+ice_cream_sale = 11
+ice_cream_savings = ice_cream_original - ice_cream_sale
+
+milk_discount = 0.5
+
+num_ice_cream = 2
+num_milk = 4
+
+answer = (ice_cream_savings * num_ice_cream) + (milk_discount * num_milk)
+```"
+gsm8k-439,Direct answer,17.0,17.0,True,,2,0,3.09,17
+gsm8k-439,Chain of thought,17.0,17.0,True,,191,0,1.09,"Wayne's drive time is 4 minutes.
+Bernadette's drive time is four times as long as Wayne's, which is 4 * 4 = 16 minutes.
+Bernadette wants to arrive 5 minutes before Wayne.
+Wayne's arrival time is his departure time plus 4 minutes.
+Bernadette's arrival time needs to be (Wayne's departure time + 4 - 5) = Wayne's departure time - 1 minute.
+Bernadette's departure time plus her 16-minute drive time must equal her arrival time (Wayne's departure time - 1 minute).
+Therefore, Bernadette's departure time = Wayne's departure time - 1 - 16 = Wayne's departure time - 17 minutes.
+Thus, Bernadette should leave 17 minutes earlier than Wayne.
+
+Final answer: 17"
+gsm8k-439,Python tool,17.0,17.0,True,,239,0,1.68,"```python
+wayne_drive_time = 4
+bernadette_drive_time = wayne_drive_time * 4
+desired_difference = 5
+
+# Bernadette needs to arrive 5 minutes BEFORE Wayne.
+# Time of arrival relative to departure:
+# Wayne arrival = Wayne departure + wayne_drive_time
+# Bernadette arrival = Bernadette departure + bernadette_drive_time
+# We want Bernadette arrival = Wayne arrival - desired_difference
+# Bernadette departure + bernadette_drive_time = (Wayne departure + wayne_drive_time) - 5
+# Difference in departure times (Bernadette departure - Wayne departure) = wayne_drive_time - bernadette_drive_time - 5
+
+# Or simply:
+# Total time Bernadette needs = bernadette_drive_time + 5 (to arrive 5 mins before Wayne)
+# Wayne's total time = wayne_drive_time
+# Difference in how much earlier she needs to leave:
+
+answer = bernadette_drive_time + desired_difference - wayne_drive_time
+```"
+gsm8k-457,Direct answer,45.0,45.0,True,,2,0,2.97,45
+gsm8k-457,Chain of thought,45.0,45.0,True,,116,0,1.35,"Step 1: Katelyn initially saw 50 fairies.
+Step 2: One of her friends saw half as many fairies as Katelyn saw come from the east. Calculation: 50 / 2 = 25 fairies.
+Step 3: These new fairies joined the existing ones. Calculation: 50 + 25 = 75 fairies.
+Step 4: Later, 30 fairies flew away. Calculation: 75 - 30 = 45 fairies.
+
+Final answer: 45"
+gsm8k-457,Python tool,45.0,45.0,True,,64,0,4.7,"```python
+initial_fairies = 50
+new_fairies = initial_fairies / 2
+fairies_after_joining = initial_fairies + new_fairies
+fairies_leaving = 30
+answer = fairies_after_joining - fairies_leaving
+```"
+gsm8k-492,Direct answer,32.0,32.0,True,,2,0,1.18,32
+gsm8k-492,Chain of thought,32.0,32.0,True,,68,0,0.97,"To find out how much Sally spends in all, let's break it down step by step:
+
+Cost of the small pizza = $8
+Cost of the family-size pizza = 3 * $8 = $24
+Total cost = $8 + $24 = $32
+
+Final answer: $32"
+gsm8k-492,Python tool,32.0,32.0,True,,32,0,1.52,"```python
+small_pizza = 8
+family_pizza = small_pizza * 3
+answer = small_pizza + family_pizza
+```"
+gsm8k-663,Direct answer,193.0,193.0,True,,3,0,1.17,193
+gsm8k-663,Chain of thought,193.0,193.0,True,,116,0,1.51,"Total newspapers delivered = 600
+Newspapers delivered to District A = 198
+Newspapers delivered to District C = 209
+
+First, let's find the total number of newspapers delivered to District A and District C combined:
+198 + 209 = 407
+
+Next, subtract the combined total for District A and C from the total number of newspapers to find the amount delivered to District B:
+600 - 407 = 193
+
+Final answer: 193"
+gsm8k-663,Python tool,193.0,193.0,True,,57,0,3.2,"```python
+total_newspapers = 600
+district_a = 198
+district_c = 209
+
+district_b = total_newspapers - (district_a + district_c)
+answer = district_b
+```"
+gsm8k-748,Direct answer,336.0,336.0,True,,3,0,1.64,336
+gsm8k-748,Chain of thought,336.0,336.0,True,,108,0,1.86,"Sean has 56 marbles.
+Carl has four times as many marbles as Sean, so Carl = 4 * 56 = 224.
+Sean has half as many marbles as Cal, which means Cal has twice as many marbles as Sean, so Cal = 2 * 56 = 112.
+The combined number of marbles that Carl and Cal have is Carl + Cal = 224 + 112 = 336.
+
+Final answer: 336"
+gsm8k-748,Python tool,336.0,336.0,True,,32,0,1.17,"```python
+sean = 56
+carl = 4 * sean
+cal = 2 * sean
+answer = carl + cal
+```"
+gsm8k-808,Direct answer,12.0,10.5,False,,4,0,1.93,10.5
+gsm8k-808,Chain of thought,12.0,12.0,True,,132,0,2.03,"To find out how many gallons of tea were at the beginning of the party, we can calculate the total amount consumed in quarts, add the remaining quarts, and then convert the total from quarts to gallons.
+
+Amount drunk by the 4 students = 4 * 1.5
+Amount drunk by the 16 students = 16 * 2
+Total amount drunk in quarts = 6.0 + 32.0
+Total amount at the beginning in quarts = 38.0 + 10
+Total amount at the beginning in gallons = 48.0 / 4
+
+Final answer: 12"
+gsm8k-808,Python tool,12.0,12.0,True,,107,0,1.47,"```python
+quarts_left = 10
+four_students_drinking = 4 * 1.5
+sixteen_students_drinking = 16 * 2
+
+total_quarts_consumed = four_students_drinking + sixteen_students_drinking
+total_quarts_at_beginning = quarts_left + total_quarts_consumed
+
+# Convert quarts to gallons (4 quarts in a gallon)
+answer = total_quarts_at_beginning / 4
+```"
+gsm8k-856,Direct answer,7.0,7.0,True,,1,0,1.49,7
+gsm8k-856,Chain of thought,7.0,7.0,True,,140,0,1.33,"Step 1: Find the total number of glue sticks needed for the class by multiplying the number of students by 2.
+27 students * 2 glue sticks/student = 54 glue sticks
+
+Step 2: Determine how many packs of 8 are needed to get at least 54 glue sticks by dividing the total needed by the number of sticks per pack.
+54 / 8 = 6.75 packs
+
+Step 3: Since Mr. Jackson can only buy whole packs and needs enough to cover the decimal, round up to the next whole number.
+Ceiling of 6.75 = 7 packs
+
+Final answer: 7"
+gsm8k-856,Python tool,7.0,7.0,True,,64,0,1.4,"```python
+import math
+
+students = 27
+glue_per_student = 2
+glue_per_pack = 8
+
+total_glue_needed = students * glue_per_student
+answer = math.ceil(total_glue_needed / glue_per_pack)
+```"
+gsm8k-869,Direct answer,500.0,500.0,True,,3,0,2.46,500
+gsm8k-869,Chain of thought,500.0,500.0,True,,107,0,1.63,"To find out how much change the seller will give back, let's break down the calculations step by step:
+
+Calculate the total cost of the 5 phones by multiplying the number of phones by the cost per phone: 5 * 700 = 3500.
+Calculate the change to be returned by subtracting the total cost of the phones from the amount given to the seller: 4000 - 3500 = 500.
+
+Final answer: $500"
+gsm8k-869,Python tool,500.0,500.0,True,,56,0,3.69,"```python
+cost_per_phone = 700
+num_phones = 5
+total_cost = cost_per_phone * num_phones
+
+amount_given = 4000
+answer = amount_given - total_cost
+```"
+gsm8k-888,Direct answer,10.0,10.0,True,,2,0,1.36,10
+gsm8k-888,Chain of thought,10.0,10.0,True,,82,0,1.59,"Step 1: Start with the total number of cookies Lani baked, which is 55.
+Step 2: Subtract the 5 cookies she ate from the total: 55 - 5 = 50.
+Step 3: Divide the remaining cookies equally into the 5 jars: 50 / 5 = 10.
+
+Final answer: 10"
+gsm8k-888,Python tool,10.0,10.0,True,,49,0,2.85,"```python
+total_cookies = 55
+eaten_cookies = 5
+remaining_cookies = total_cookies - eaten_cookies
+num_jars = 5
+answer = remaining_cookies // num_jars
+```"
+gsm8k-1039,Direct answer,160.0,168.0,False,,3,0,2.22,168
+gsm8k-1039,Chain of thought,160.0,160.0,True,,163,0,1.21,"To find the total square feet of fabric Jim needs, let's break it down step by step:
+
+First, calculate the length of each piece of fabric by adding 2 feet to the bed's length:
+6 feet + 2 feet = 8 feet
+
+Next, calculate the width of each piece of fabric by adding 2 feet to the bed's width:
+8 feet + 2 feet = 10 feet
+
+Calculate the area of one piece of fabric by multiplying its length by its width:
+8 feet * 10 feet = 80 square feet
+
+Since Jim needs two pieces of fabric, multiply the area of one piece by 2:
+80 square feet * 2 = 160 square feet
+
+Final answer: 160"
+gsm8k-1039,Python tool,160.0,160.0,True,,65,0,1.06,"```python
+bed_length = 6
+bed_width = 8
+
+fabric_length = bed_length + 2
+fabric_width = bed_width + 2
+
+area_one_piece = fabric_length * fabric_width
+answer = area_one_piece * 2
+```"
+gsm8k-1097,Direct answer,480.0,480.0,True,,3,0,2.36,480
+gsm8k-1097,Chain of thought,480.0,480.0,True,,119,0,1.29,"To find the total number of people inside the church, we need to calculate the total number of people who arrived by buses and cars.
+
+1. Calculate the number of people who arrived by bus:
+12 buses * 35 people/bus = 420 people
+
+2. Calculate the number of people who arrived by car:
+20 cars * 3 people/car = 60 people
+
+3. Calculate the total number of people:
+420 people + 60 people = 480 people
+
+Final answer: 480"
+gsm8k-1097,Python tool,480.0,482.0,False,,93,0,1.46,"```python
+cars = 20
+buses = 12
+
+people_per_car = 3
+people_per_bus = 35
+
+total_car_people = cars * people_per_car
+total_bus_people = buses * people_per_bus
+
+# Plus Mary and John (the bride and groom)
+answer = total_car_people + total_bus_people + 2
+```"
+gsm8k-1128,Direct answer,9.0,9.0,True,,1,0,0.89,9
+gsm8k-1128,Chain of thought,9.0,9.0,True,,105,0,1.76,"To find Vince's age now, let's break down the information step by step:
+
+Liam's age now is 16.
+Liam's age two years ago was 16 - 2 = 14.
+Two years ago, Liam was twice the age of Vince, so Vince's age two years ago was 14 / 2 = 7.
+Vince's age now is 7 + 2 = 9.
+
+Final answer: 9"
+gsm8k-1128,Python tool,9.0,9.0,True,,80,0,1.49,"```python
+liams_age_now = 16
+liams_age_two_years_ago = liams_age_now - 2
+vinces_age_two_years_ago = liams_age_two_years_ago / 2
+answer = int(vinces_age_two_years_ago + 2)
+```"
+gsm8k-1158,Direct answer,7300.0,409400.0,False,,6,0,1.65,409400
+gsm8k-1158,Chain of thought,7300.0,7300.0,True,,196,0,1.69,"To find out how many more bottles of juice Hortex needs to produce, let's break down the problem step by step:
+
+First, calculate how many bottles are needed to satisfy 100% of the daily energy needs of 1 person. Since each bottle covers 20%, it takes $100\% / 20\% = 5$ bottles for 1 person.
+Next, calculate the total number of bottles needed to satisfy 100% of the daily energy needs of 2300 people by multiplying the number of people by 5 bottles each: $2300 \times 5 = 11500$ bottles.
+Now, find the difference between the total number of bottles needed and the number of bottles Hortex currently produces daily: $11500 - 4200 = 7300$ bottles.
+
+Final answer: 7300"
+gsm8k-1158,Python tool,7300.0,7300.0,True,,103,0,2.0,"```python
+daily_production = 4200
+energy_coverage_per_bottle = 0.20
+target_people = 2300
+target_energy_percentage_per_person = 1.0
+
+total_bottles_needed = target_people * (
+    target_energy_percentage_per_person / energy_coverage_per_bottle
+)
+answer = int(total_bottles_needed - daily_production)
+```"
+gsm8k-1181,Direct answer,20.0,11.0,False,,2,0,1.06,11
+gsm8k-1181,Chain of thought,20.0,20.0,True,,256,0,1.87,"Let $W$ be Wendy's current age and $C$ be Colin's current age.
+
+From the first sentence, Wendy's current age is 5 times Colin's age 7 years from now:
+$W = 5(C + 7)$
+
+From the second sentence, in 25 years, Colin's age will be a third of Wendy's current age:
+$C + 25 = \frac{1}{3}W$
+
+Substitute the first equation into the second equation:
+$C + 25 = \frac{1}{3} \times 5(C + 7)$
+
+Multiply the entire equation by 3 to eliminate the fraction:
+$3(C + 25) = 5(C + 7)$
+
+Expand both sides of the equation:
+$3C + 75 = 5C + 35$
+
+Subtract $3C$ from both sides:
+$75 = 2C + 35$
+
+Subtract 35 from both sides:
+$40 = 2C$
+
+Divide by 2:
+$C = 20$
+
+Final answer: 20"
+gsm8k-1181,Python tool,20.0,20.0,True,,165,0,2.05,"```python
+from sympy import symbols, Eq, solve
+
+# Let C be Colin's current age and W be Wendy's current age.
+C, W = symbols('C W')
+
+# Equation 1: Wendy is five times as old as Colin will be seven years from now.
+eq1 = Eq(W, 5 * (C + 7))
+
+# Equation 2: In 25 years, Colin will be a third as old as Wendy is now.
+eq2 = Eq(C + 25, W / 3)
+
+# Solve the system of equations
+solution = solve((eq1, eq2), (C, W))
+
+# Store Colin's current age in the variable 'answer'
+answer = solution[C]
+```"
+gsm8k-1193,Direct answer,9.0,9.5,False,,5,0,0.79,$9.50
+gsm8k-1193,Chain of thought,9.0,9.0,True,,134,0,1.14,"Money earned from emptying the dishwasher: 6 times * $0.50 = $3.00
+Money earned from doing laundry: 1 time * $3.00 = $3.00
+Money earned from taking the trash out: 2 times * $0.75 = $1.50
+Money earned from cleaning his room: 1 time * $1.50 = $1.50
+Total money earned: $3.00 + $3.00 + $1.50 + $1.50 = $9.00
+
+Final answer: $9.00"
+gsm8k-1193,Python tool,9.0,9.0,True,,128,0,2.93,"```python
+laundry_pay = 3.00
+room_pay = 1.50
+trash_pay = 0.75
+dishwasher_pay = 0.50
+
+laundry_count = 1
+room_count = 1
+trash_count = 2
+dishwasher_count = 6
+
+answer = (
+    (laundry_pay * laundry_count) +
+    (room_pay * room_count) +
+    (trash_pay * trash_count) +
+    (dishwasher_pay * dishwasher_count)
+)
+```"
+gsm8k-1199,Direct answer,2.0,2.0,True,,1,0,1.5,2
+gsm8k-1199,Chain of thought,2.0,2.0,True,,136,0,2.74,"Start with the initial amount of root beer: 24 gallons.
+Subtract the amount the children drank on the first day: 24 - 4 = 20 gallons.
+Subtract the amount Barbie spilled on the second day: 20 - 7 = 13 gallons.
+Subtract the amount Ronnie drank on the third day: 13 - 5 = 8 gallons.
+Calculate the total number of people at the party: Fred + 3 people = 4 people.
+Divide the remaining root beer equally among the 4 people: 8 / 4 = 2 gallons per person.
+
+Final answer: 2 gallons"
+gsm8k-1199,Python tool,2.0,2.0,True,,113,0,2.0,"```python
+initial_gallons = 24
+children_drank = 4
+barbie_spilled = 7
+ronnie_drank = 5
+
+remaining_gallons = (
+    initial_gallons - children_drank - barbie_spilled - ronnie_drank
+)
+
+# 3 people showed up for the party + Fred = 4 people total sharing the root beer
+total_people = 3 + 1
+
+answer = remaining_gallons / total_people
+```"
+gsm8k-1284,Direct answer,25.0,25.0,True,,2,0,0.92,25
+gsm8k-1284,Chain of thought,25.0,25.0,True,,131,0,1.59,"Step 1: The truck starts the first street with 5 children.
+Step 2: On the second street, each of the existing children is joined by 1 more child, doubling the number of children (5 * 2 = 10).
+Step 3: On the third street, each child in the existing group is joined by another 2 children, meaning the group size is multiplied by 3 (10 * 3 = 30).
+Step 4: The original 5 children give up and leave the group (30 - 5 = 25).
+
+Final answer: 25"
+gsm8k-1284,Python tool,25.0,25.0,True,,129,0,1.55,"```python
+# Number of children at the end of the first street
+children = 5
+
+# On the second street, each child is joined by another child (doubling the group)
+children *= 2
+
+# On the third street, each child in the existing group is joined by another 2 children
+# This means the group size multiplies by 3 (original + 2 new = 3 times the previous number)
+children *= 3
+
+# The original 5 children give up and leave the group
+children -= 5
+
+# Store the final number in a variable named answer
+answer = children
+```"
+gsm8k-1291,Direct answer,27.0,27.0,True,,2,0,3.19,27
+gsm8k-1291,Chain of thought,27.0,27.0,True,,65,0,1.93,"George has 18 pens.
+Timothy has three times the number of pens that George owns, which is 3 * 18 = 54 pens.
+Sarah has half as many pens as Timothy, which is 54 / 2 = 27 pens.
+
+Final answer: 27"
+gsm8k-1291,Python tool,27.0,27.0,True,,48,0,1.71,"```python
+george_pens = 18
+timothy_pens = george_pens * 3
+sarah_pens = timothy_pens / 2
+answer = int(sarah_pens)
+```"
