@@ -197,6 +197,31 @@ def checkpoint(stage):
     save_to_github({CACHE_FILE: "results/" + CACHE_FILE}, f"Run {RUN_ID}: cache after {stage} ({len(_cache)} responses)")
 
 
+def save_part(files, stage):
+    """Save a finished part's tables and figures (to this run's folder and to results/latest) plus the cache."""
+    out = {f: f"results/runs/{RUN_ID}/{f}" for f in files}
+    out.update({f: f"results/latest/{f}" for f in files})
+    out[CACHE_FILE] = "results/" + CACHE_FILE
+    save_to_github(out, f"Run {RUN_ID}: {stage} results")
+
+
+# Check now, before any model calls, that results can be saved to GitHub.
+GITHUB_OK = False
+if SAVE_TO_GITHUB:
+    _tok = _github_token()
+    if not _tok:
+        print("WARNING: no GITHUB_TOKEN secret found (or notebook access not granted). Results will NOT be saved to GitHub.")
+    else:
+        try:
+            _rp = requests.get(f"https://api.github.com/repos/{GITHUB_REPO}", timeout=30,
+                               headers={"Authorization": f"Bearer {_tok}", "Accept": "application/vnd.github+json"})
+            GITHUB_OK = _rp.status_code == 200 and _rp.json().get("permissions", {}).get("push", False)
+            print(f"GitHub saving: {'OK, the token can write to ' + GITHUB_REPO if GITHUB_OK else 'FAILED'}"
+                  + ("" if GITHUB_OK else f" (HTTP {_rp.status_code}). Give the token Contents: read and write on this repo."))
+        except Exception as e:
+            print("WARNING: could not check GitHub access:", type(e).__name__)
+
+
 _last_call = [0.0]
 CALLS = {"api": 0, "cached": 0}
 
@@ -489,6 +514,7 @@ plt.tight_layout(); plt.savefig("expA_accuracy_tokens.png", dpi=160); plt.show()
 show_df(summaryA[["slice", "n", "acc_direct", "acc_cot", "delta_points", "out_tokens_direct", "out_tokens_cot"]],
         "Part A summary (accuracy in %, Δ in percentage points)")
 show_df(dfA.groupby("subject")[["correct_direct", "correct_cot"]].mean().mul(100).round(0), "Accuracy by subject (%)")
+save_part(["expA_results.csv", "expA_summary.csv", "expA_accuracy_tokens.png"], "Part A")
 
 # %% [markdown]
 # ## 3. Part B: planning vs execution. Is CoT just a weak calculator?
@@ -551,6 +577,7 @@ plt.tight_layout(); plt.savefig("expB_plan_vs_execution.png", dpi=160); plt.show
 show_df(summaryB, "Part B summary")
 _ex = dfB[(dfB.setting == "Python tool")].iloc[0]
 show_md(f"**Example program written by the model** (gold answer {_ex.gold:g}, Python result {_ex.pred}):\n\n{_ex.output}")
+save_part(["expB_results.csv", "expB_summary.csv", "expB_plan_vs_execution.png"], "Part B")
 
 # %% [markdown]
 # ## 4. Part C: does the finding hold for my NCA compliance assistant?
@@ -630,6 +657,7 @@ show_df(summaryC, "Part C summary (percentages for the first two columns)")
 _old = os.path.join(NCA_DIR, "results", "latest", "strategy_summary.csv")
 if os.path.exists(_old):
     show_df(pd.read_csv(_old), "For reference: my NCA project's original prompt comparison (P4 = chain of thought)")
+save_part(["expC_results.csv", "expC_summary.csv", "expC_nca.png"], "Part C")
 
 # %% [markdown]
 # ## 5. How direct is "direct"? Hidden thinking tokens
@@ -652,6 +680,7 @@ _th.to_csv("thinking_tokens.csv", index=False)
 show_df(_th, f"Hidden thinking tokens per answer (thinking level: {THINKING_ACTIVE[0] or 'model default'})")
 _share = (dfA.thought_tokens_direct > 0).mean() * 100
 print(f"Direct answers in Part A that used any hidden thinking: {_share:.0f}%")
+save_part(["thinking_tokens.csv"], "hidden thinking tokens")
 
 # %% [core_export]
 # ---------------- Save this run's results to GitHub ----------------
