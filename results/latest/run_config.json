@@ -1,5 +1,5 @@
 {
-  "run_id": "2026-12-05_1211",
+  "run_id": "2026-12-06_0052",
   "model": "gemini-3.5-flash-lite",
   "thinking_level": "MINIMAL",
   "temperature": null,
@@ -22,7 +22,7 @@
   "n_gsm8k": 30,
   "n_nca": 10,
   "api_calls": {
-    "api": 310,
-    "cached": 0
+    "api": 0,
+    "cached": 310
   }
 }
