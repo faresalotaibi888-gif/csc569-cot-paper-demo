@@ -1,5 +1,5 @@
-id,group,subject,gold,has_eq,pred_direct,pred_cot,correct_direct,correct_cot,out_tokens_direct,out_tokens_cot,thought_tokens_direct,thought_tokens_cot,latency_direct,latency_cot,answer_cot,direct_showed_working
-elementary_mathematics-24,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,146,0,0,0.92,2.07,"To find the solution to the equation $x + 2.7 = 8.4$, we can solve for $x$ by subtracting $2.7$ from both sides of the equation:
+id,group,subject,gold,has_eq,pred_direct,pred_cot,correct_direct,correct_cot,out_tokens_direct,out_tokens_cot,thought_tokens_direct,thought_tokens_cot,latency_direct,latency_cot,direct_showed_working,answer_cot
+elementary_mathematics-24,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,146,0,0,0.92,2.07,False,"To find the solution to the equation $x + 2.7 = 8.4$, we can solve for $x$ by subtracting $2.7$ from both sides of the equation:
 
 $$x = 8.4 - 2.7$$
 
@@ -19,8 +19,8 @@ D. 22.68
 
 The correct choice is B.
 
-Answer: B",False
-elementary_mathematics-37,math-heavy,elementary_mathematics,D,False,D,D,True,True,1,180,0,0,1.11,1.56,"To find the correct expression, let's break down the phrase step by step:
+Answer: B"
+elementary_mathematics-37,math-heavy,elementary_mathematics,D,False,D,D,True,True,1,180,0,0,1.11,1.56,False,"To find the correct expression, let's break down the phrase step by step:
 
 1. Identify the unknown number: ""a number, $p$"" means we start with $p$.
 2. Interpret the operation: ""3 fewer than"" means we are taking 3 away from that number. 
@@ -32,16 +32,16 @@ Looking at the options:
 - C. $3 / p$ (This means ""3 divided by $p$"")
 - D. $p - 3$ (This means ""3 fewer than $p$"")
 
-Answer: D",False
-elementary_mathematics-48,math-heavy,elementary_mathematics,D,False,D,D,True,True,1,154,0,0,0.9,2.74,"To round the number 836,527 to the nearest ten thousand, let's follow these steps:
+Answer: D"
+elementary_mathematics-48,math-heavy,elementary_mathematics,D,False,D,D,True,True,1,154,0,0,0.9,2.74,False,"To round the number 836,527 to the nearest ten thousand, let's follow these steps:
 
 1. Identify the digit in the ten-thousands place. In 836,527, the digit in the ten-thousands place is **3**.
 2. Look at the digit immediately to the right (the thousands place) to decide whether to round up or down. That digit is **6**.
 3. Since 6 is 5 or greater, we round up by increasing the ten-thousands digit by 1 (changing 3 to 4) and changing all the digits to the right to zeros.
 4. This gives us **840,000**.
 
-Answer: D",False
-elementary_mathematics-77,math-heavy,elementary_mathematics,D,True,D,D,True,True,1,319,0,0,2.01,2.47,"To find the simplest form of the fraction $\frac{60}{72}$, we need to find the greatest common divisor (GCD) of both the numerator (60) and the denominator (72), and then divide both numbers by that GCD.
+Answer: D"
+elementary_mathematics-77,math-heavy,elementary_mathematics,D,True,D,D,True,True,1,319,0,0,2.01,2.47,False,"To find the simplest form of the fraction $\frac{60}{72}$, we need to find the greatest common divisor (GCD) of both the numerator (60) and the denominator (72), and then divide both numbers by that GCD.
 
 1. **Find the factors of 60:** 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.
 2. **Find the factors of 72:** 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72.
@@ -61,8 +61,8 @@ D. 5 over 6
 
 The correct option is D.
 
-Answer: D",False
-elementary_mathematics-165,math-heavy,elementary_mathematics,B,False,B,B,True,True,1,309,0,0,2.57,2.46,"To determine which statement is true, let's analyze the effect of Marguerite's new score of 100 on the statistical measures of her spelling test scores.
+Answer: D"
+elementary_mathematics-165,math-heavy,elementary_mathematics,B,False,B,B,True,True,1,309,0,0,2.57,2.46,False,"To determine which statement is true, let's analyze the effect of Marguerite's new score of 100 on the statistical measures of her spelling test scores.
 
 1. **Understand the previous scores:** All of Marguerite's previous spelling test scores were between 75 and 89. This means her previous scores were relatively lower than 100.
 2. **Analyze the Mean (Average):** 
@@ -75,8 +75,8 @@ elementary_mathematics-165,math-heavy,elementary_mathematics,B,False,B,B,True,Tr
 
 Therefore, adding a score of 100 will definitely increase the mean of her scores.
 
-Answer: B",False
-elementary_mathematics-187,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,187,0,0,1.94,3.44,"To find the correct equation and solution, let's break down the problem step by step:
+Answer: B"
+elementary_mathematics-187,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,187,0,0,1.94,3.44,False,"To find the correct equation and solution, let's break down the problem step by step:
 
 1. Let $p$ represent the number of points the player scored in his second game.
 2. The problem states that his first game score (18 points) is 4 points fewer than his second game score ($p$).
@@ -90,8 +90,8 @@ elementary_mathematics-187,math-heavy,elementary_mathematics,B,True,B,B,True,Tru
 
 So, the equation is $18 = p - 4$ and the solution is $22$. This matches option B.
 
-Answer: B",False
-elementary_mathematics-202,math-heavy,elementary_mathematics,A,True,A,A,True,True,1,105,0,0,1.34,1.75,"To find the Greatest Common Divisor (GCD) of 25 and 55, we can find the prime factorization of both numbers:
+Answer: B"
+elementary_mathematics-202,math-heavy,elementary_mathematics,A,True,A,A,True,True,1,105,0,0,1.34,1.75,False,"To find the Greatest Common Divisor (GCD) of 25 and 55, we can find the prime factorization of both numbers:
 
 - The prime factorization of 25 is: $5 \times 5 = 5^2$
 - The prime factorization of 55 is: $5 \times 11$
@@ -100,15 +100,15 @@ The greatest common factor that both numbers share is 5.
 
 Therefore, the GCD of 25 and 55 is 5.
 
-Answer: A",False
-elementary_mathematics-274,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,110,0,0,1.64,1.3,"Step 1: Find the amount of the markdown by calculating 15% of the original price ($138.00).
+Answer: A"
+elementary_mathematics-274,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,110,0,0,1.64,1.3,False,"Step 1: Find the amount of the markdown by calculating 15% of the original price ($138.00).
 $$\text{Markdown} = 0.15 \times 138.00 = 20.70$$
 
 Step 2: Subtract the markdown from the original price to find the new price.
 $$\text{New Price} = 138.00 - 20.70 = 117.30$$
 
-Answer: B",False
-elementary_mathematics-298,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,268,0,0,1.09,3.07,"To find the number of floors in the building, we need to divide the total height of the building by the height of each story.
+Answer: B"
+elementary_mathematics-298,math-heavy,elementary_mathematics,B,True,B,B,True,True,1,268,0,0,1.09,3.07,False,"To find the number of floors in the building, we need to divide the total height of the building by the height of each story.
 
 1. Total height of the building = $185.9$ feet
 2. Height of each story = $14.3$ feet
@@ -125,8 +125,8 @@ Now, let's test the given options by multiplying them by $14.3$:
 
 Since $13 \times 14.3 = 185.9$, the building has 13 floors.
 
-Answer: B",False
-elementary_mathematics-333,math-heavy,elementary_mathematics,C,True,B,B,False,False,1,157,0,0,2.78,2.13,"To find the value of the expression $-25 - (-11)$, we can follow these steps:
+Answer: B"
+elementary_mathematics-333,math-heavy,elementary_mathematics,C,True,B,B,False,False,1,157,0,0,2.78,2.13,False,"To find the value of the expression $-25 - (-11)$, we can follow these steps:
 
 1. Understand that subtracting a negative number is the same as adding the corresponding positive number. Therefore, the expression $-25 - (-11)$ becomes:
    $$-25 + 11$$
@@ -136,8 +136,8 @@ elementary_mathematics-333,math-heavy,elementary_mathematics,C,True,B,B,False,Fa
 3. This gives us:
    $$-14$$
 
-Answer: B",False
-high_school_mathematics-19,math-heavy,high_school_mathematics,B,True,B,B,True,True,1,322,0,0,1.8,1.67,"To find the range of the function $f(x) = \frac{1}{1-x}$, we want to find all the possible values of $y$ such that $y = \frac{1}{1-x}$ for some $x$ in the domain of $f$ (where $x \neq 1$).
+Answer: B"
+high_school_mathematics-19,math-heavy,high_school_mathematics,B,True,B,B,True,True,1,322,0,0,1.8,1.67,False,"To find the range of the function $f(x) = \frac{1}{1-x}$, we want to find all the possible values of $y$ such that $y = \frac{1}{1-x}$ for some $x$ in the domain of $f$ (where $x \neq 1$).
 
 Let's solve the equation for $x$ in terms of $y$:
 $$y = \frac{1}{1-x}$$
@@ -165,8 +165,8 @@ $$(-\infty, 0) \cup (0, \infty)$$
 
 This matches option B.
 
-Answer: B",False
-high_school_mathematics-29,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,417,0,0,1.34,3.23,"To find the relative maximum value of the function $y = \frac{\ln x}{x}$, we can follow these steps:
+Answer: B"
+high_school_mathematics-29,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,417,0,0,1.34,3.23,False,"To find the relative maximum value of the function $y = \frac{\ln x}{x}$, we can follow these steps:
 
 1. **Find the first derivative of the function** using the quotient rule:
    Let $y = \frac{u}{v}$, where $u = \ln x$ and $v = x$.
@@ -194,8 +194,8 @@ high_school_mathematics-29,math-heavy,high_school_mathematics,D,True,D,D,True,Tr
 
 This matches option D.
 
-Answer: D",False
-high_school_mathematics-35,math-heavy,high_school_mathematics,D,True,D,D,True,True,361,504,0,0,2.0,2.4,"To find the points on the graph of $y = f(f(x))$, we need to find values of $x$ such that we can evaluate $f(f(x))$ using the given points on the graph of $y = f(x)$.
+Answer: D"
+high_school_mathematics-35,math-heavy,high_school_mathematics,D,True,D,D,True,True,361,504,0,0,2.0,2.4,True,"To find the points on the graph of $y = f(f(x))$, we need to find values of $x$ such that we can evaluate $f(f(x))$ using the given points on the graph of $y = f(x)$.
 
 The given points are:
 1. $f(1) = 5$
@@ -224,8 +224,8 @@ $$ab + cd = (2)(1) + (3)(5) = 2 + 15 = 17$$
 
 Looking at the multiple-choice options, 17 corresponds to option D.
 
-Answer: D",True
-high_school_mathematics-44,math-heavy,high_school_mathematics,C,True,C,C,True,True,411,543,0,0,2.56,3.87,"To find the total distance Alex walked after placing the $50^\text{th}$ stone and returning to the crate, let's break down the distance walked for each stone.
+Answer: D"
+high_school_mathematics-44,math-heavy,high_school_mathematics,C,True,C,C,True,True,411,543,0,0,2.56,3.87,True,"To find the total distance Alex walked after placing the $50^\text{th}$ stone and returning to the crate, let's break down the distance walked for each stone.
 
 1. **For the $1^\text{st}$ stone:** 
    - Walks 3 feet to place it, and walks 3 feet back to the crate.
@@ -260,8 +260,8 @@ $$\text{Total Distance} = 5100 + 100 = 5200 \text{ feet}.$$
 
 This matches option C.
 
-Answer: C",True
-high_school_mathematics-46,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,256,0,0,0.81,2.46,"To find the smallest prime number whose digits sum to $19$ among the given options, let's examine each choice:
+Answer: C"
+high_school_mathematics-46,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,256,0,0,0.81,2.46,False,"To find the smallest prime number whose digits sum to $19$ among the given options, let's examine each choice:
 
 1. **Option A: 5**
    - The digit sum is $5$. (Not 19)
@@ -281,8 +281,8 @@ high_school_mathematics-46,math-heavy,high_school_mathematics,D,True,D,D,True,Tr
 
 Thus, among the given choices, 199 is the only prime number whose digits sum to 19.
 
-Answer: D",False
-high_school_mathematics-109,math-heavy,high_school_mathematics,D,True,D,D,True,True,59,255,0,0,1.17,2.47,"To find the reciprocal of $0.\overline{7}$, let's follow these steps:
+Answer: D"
+high_school_mathematics-109,math-heavy,high_school_mathematics,D,True,D,D,True,True,59,255,0,0,1.17,2.47,True,"To find the reciprocal of $0.\overline{7}$, let's follow these steps:
 
 1. Convert the repeating decimal $0.\overline{7}$ into a common fraction. 
    Let $x = 0.7777...$
@@ -305,8 +305,8 @@ D. $\frac{9}{7}$
 
 The correct option is D.
 
-Answer: D",True
-high_school_mathematics-123,math-heavy,high_school_mathematics,B,True,B,B,True,True,121,288,0,0,1.47,2.09,"To find the exponent of $x$ when the expression $(x\sqrt{x^3})^4$ is simplified, let's break it down step by step:
+Answer: D"
+high_school_mathematics-123,math-heavy,high_school_mathematics,B,True,B,B,True,True,121,288,0,0,1.47,2.09,True,"To find the exponent of $x$ when the expression $(x\sqrt{x^3})^4$ is simplified, let's break it down step by step:
 
 1. Express the square root as a fractional exponent: 
    $$\sqrt{x^3} = x^{\frac{3}{2}}$$
@@ -325,8 +325,8 @@ high_school_mathematics-123,math-heavy,high_school_mathematics,B,True,B,B,True,T
 
 The exponent of $x$ is 10, which corresponds to option B.
 
-Answer: B",True
-high_school_mathematics-214,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,225,0,0,1.19,1.36,"To find the number of ways to select 5 students from a group of 6 students, we use the combination formula, since the order of selection does not matter:
+Answer: B"
+high_school_mathematics-214,math-heavy,high_school_mathematics,D,True,D,D,True,True,1,225,0,0,1.19,1.36,False,"To find the number of ways to select 5 students from a group of 6 students, we use the combination formula, since the order of selection does not matter:
 
 $$\binom{n}{k} = \frac{n!}{k!(n-k)!}$$
 
@@ -342,8 +342,8 @@ Alternatively, selecting 5 students to be *in* the group is the same as selectin
 
 Therefore, there are 6 ways to select the students.
 
-Answer: D",False
-high_school_mathematics-222,math-heavy,high_school_mathematics,B,True,B,B,True,True,371,941,0,0,2.67,3.01,"To find the expected value of the larger of the two numbers rolled on two fair six-sided dice, we can use the definition of expected value:
+Answer: D"
+high_school_mathematics-222,math-heavy,high_school_mathematics,B,True,B,B,True,True,371,941,0,0,2.67,3.01,True,"To find the expected value of the larger of the two numbers rolled on two fair six-sided dice, we can use the definition of expected value:
 $$E(X) = \sum_{k=1}^{6} k \cdot P(X = k)$$
 
 where $X$ is the random variable representing the larger of the two dice rolls (or the common value if they are equal), and $k$ can take values from $1$ to $6$.
@@ -401,8 +401,8 @@ $$E(X) = \frac{161}{36}$$
 
 This matches option B.
 
-Answer: B",True
-high_school_mathematics-259,math-heavy,high_school_mathematics,A,True,A,A,True,True,216,338,0,0,1.58,2.56,"To find all positive values of $c$ for which the inequality $x^2 - 6x + c < 0$ has real solutions for $x$, we can analyze the quadratic expression $f(x) = x^2 - 6x + c$.
+Answer: B"
+high_school_mathematics-259,math-heavy,high_school_mathematics,A,True,A,A,True,True,216,338,0,0,1.58,2.56,True,"To find all positive values of $c$ for which the inequality $x^2 - 6x + c < 0$ has real solutions for $x$, we can analyze the quadratic expression $f(x) = x^2 - 6x + c$.
 
 For the inequality $x^2 - 6x + c < 0$ to have real solutions, the parabola $y = x^2 - 6x + c$ must dip below the $x$-axis. This means that the equation $x^2 - 6x + c = 0$ must have two distinct real roots. 
 
@@ -423,8 +423,8 @@ $$0 < c < 9$$
 
 Expressed in interval notation, this is $(0, 9)$.
 
-Answer: A",True
-high_school_statistics-15,math-heavy,high_school_statistics,D,False,D,D,True,True,1,282,0,0,2.22,1.91,"To determine which of the given actions will increase the power of a hypothesis test, let's analyze each statement:
+Answer: A"
+high_school_statistics-15,math-heavy,high_school_statistics,D,False,D,D,True,True,1,282,0,0,2.22,1.91,False,"To determine which of the given actions will increase the power of a hypothesis test, let's analyze each statement:
 
 * **Power of a test** is the probability of correctly rejecting a false null hypothesis (denoted as $1 - \beta$, where $\beta$ is the probability of a Type II error). We want to maximize this probability.
 
@@ -436,8 +436,8 @@ high_school_statistics-15,math-heavy,high_school_statistics,D,False,D,D,True,Tru
 
 Therefore, statements I and II will increase the power of a hypothesis test.
 
-Answer: D",False
-high_school_statistics-31,math-heavy,high_school_statistics,D,True,C,D,False,True,1,309,0,0,1.63,2.42,"To find the upper critical value of $z$ ($z^*$) for a 94% confidence interval:
+Answer: D"
+high_school_statistics-31,math-heavy,high_school_statistics,D,True,C,D,False,True,1,309,0,0,1.63,2.42,False,"To find the upper critical value of $z$ ($z^*$) for a 94% confidence interval:
 
 1. **Understand the confidence level:** A 94% confidence level means that the middle 94% of the standard normal distribution is captured. 
 2. **Find the tail area:** The remaining area in both tails combined is $100\% - 94\% = 6\%$, which is $0.06$ as a proportion.
@@ -448,8 +448,8 @@ high_school_statistics-31,math-heavy,high_school_statistics,D,True,C,D,False,Tru
 
 Therefore, the correct option is D.
 
-Answer: D",False
-high_school_statistics-57,math-heavy,high_school_statistics,D,True,D,D,True,True,1,422,0,0,1.6,2.95,"To find the new standardized score (z-score) when the units are changed from seconds to minutes, let's understand how a z-score is calculated and how linear transformations affect it.
+Answer: D"
+high_school_statistics-57,math-heavy,high_school_statistics,D,True,D,D,True,True,1,422,0,0,1.6,2.95,False,"To find the new standardized score (z-score) when the units are changed from seconds to minutes, let's understand how a z-score is calculated and how linear transformations affect it.
 
 The formula for a z-score is:
 $$z = \frac{x - \mu}{\sigma}$$
@@ -475,8 +475,8 @@ Standardized scores ($z$-scores) are **unitless** measures; they represent how m
 
 Therefore, the student's standardized score remains unchanged at $z = 2.40$.
 
-Answer: D",False
-high_school_statistics-108,math-heavy,high_school_statistics,B,True,B,B,True,True,1,370,0,0,1.08,2.43,"To find the mean and standard deviation of the random variable $X + Y$, we can use the properties of expected values and variances for independent random variables.
+Answer: D"
+high_school_statistics-108,math-heavy,high_school_statistics,B,True,B,B,True,True,1,370,0,0,1.08,2.43,False,"To find the mean and standard deviation of the random variable $X + Y$, we can use the properties of expected values and variances for independent random variables.
 
 **Step 1: Find the mean ($\mu_{x+y}$)**
 The expected value (mean) of the sum of two random variables is always the sum of their individual means, regardless of whether they are independent or not.
@@ -499,8 +499,8 @@ $$\sigma_{x+y} = \sqrt{169} = 13$$
 
 Thus, the mean is 76 and the standard deviation is 13, which matches option B.
 
-Answer: B",False
-high_school_statistics-141,math-heavy,high_school_statistics,D,False,D,D,True,True,1,329,0,0,1.14,1.73,"Let's evaluate each statement step by step:
+Answer: B"
+high_school_statistics-141,math-heavy,high_school_statistics,D,False,D,D,True,True,1,329,0,0,1.14,1.73,False,"Let's evaluate each statement step by step:
 
 * **Statement A:** ""Like the normal distribution, the t-distributions are symmetric."" 
   * This is true. Both the standard normal distribution and t-distributions are bell-shaped and symmetric around zero.
@@ -513,8 +513,8 @@ high_school_statistics-141,math-heavy,high_school_statistics,D,False,D,D,True,Tr
 
 Therefore, the false statement is D.
 
-Answer: D",False
-high_school_statistics-144,math-heavy,high_school_statistics,D,True,D,D,True,True,326,441,0,0,1.72,2.81,"To find the probability that Semir will be on time for school on any given day, we can break the problem down into two scenarios based on his breakfast choices:
+Answer: D"
+high_school_statistics-144,math-heavy,high_school_statistics,D,True,D,D,True,True,326,441,0,0,1.72,2.81,True,"To find the probability that Semir will be on time for school on any given day, we can break the problem down into two scenarios based on his breakfast choices:
 
 1. **Big Breakfast (Cooking):**
    - **Probability of rolling a 1 or 2:** There are 2 favorable outcomes out of 6.
@@ -537,8 +537,8 @@ high_school_statistics-144,math-heavy,high_school_statistics,D,True,D,D,True,Tru
      $$P(\text{On Time}) = \frac{0.85}{3} + \frac{1.88}{3} = \frac{2.73}{3}$$
      $$\frac{2.73}{3} = 0.91$$
 
-Answer: D",True
-high_school_statistics-149,math-heavy,high_school_statistics,D,False,D,D,True,True,1,253,0,0,2.13,2.24,"Let's think step by step.
+Answer: D"
+high_school_statistics-149,math-heavy,high_school_statistics,D,False,D,D,True,True,1,253,0,0,2.13,2.24,False,"Let's think step by step.
 
 1. **Define a sample**: A sample is a subset of a population used to represent the whole.
 2. **Define a statistic**: A statistic is a characteristic of a sample (like the sample mean, sample proportion, etc.).
@@ -549,8 +549,8 @@ high_school_statistics-149,math-heavy,high_school_statistics,D,False,D,D,True,Tr
    - C: Incorrect. While sampling distributions can *often* be approximated by a normal distribution (due to the Central Limit Theorem), they are not *always* normal.
    - D: Correct. This accurately defines a sampling distribution as the distribution of all values taken by a statistic from all possible samples of a given size.
 
-Answer: D",False
-high_school_statistics-160,math-heavy,high_school_statistics,D,False,D,D,True,True,1,249,0,0,2.47,2.1,"To determine which of the options is most useful in establishing cause-and-effect relationships, let's evaluate each one:
+Answer: D"
+high_school_statistics-160,math-heavy,high_school_statistics,D,False,D,D,True,True,1,249,0,0,2.47,2.1,False,"To determine which of the options is most useful in establishing cause-and-effect relationships, let's evaluate each one:
 
 *   **A. A complete census:** A census collects data from an entire population. While it provides descriptive statistics about the population without sampling error, it is observational and does not manipulate variables, making it insufficient to prove causation.
 *   **B. A least squares regression line showing high correlation:** A high correlation indicates a strong relationship between two variables, but as the statistical adage goes, ""correlation does not imply causation."" Confounding variables may be present.
@@ -559,8 +559,8 @@ high_school_statistics-160,math-heavy,high_school_statistics,D,False,D,D,True,Tr
 
 Therefore, an experiment is the gold standard for establishing cause-and-effect relationships.
 
-Answer: D",False
-high_school_statistics-161,math-heavy,high_school_statistics,C,False,C,C,True,True,1,286,0,0,2.61,2.73,"To determine the most likely typical reaction of people calling into a sports talk show to give their opinion on officiating after a loss, we should consider common psychological biases in sports fans.
+Answer: D"
+high_school_statistics-161,math-heavy,high_school_statistics,C,False,C,C,True,True,1,286,0,0,2.61,2.73,False,"To determine the most likely typical reaction of people calling into a sports talk show to give their opinion on officiating after a loss, we should consider common psychological biases in sports fans.
 
 1. **Hostile media effect and self-serving bias**: Sports fans are notoriously prone to blaming referees or officials for a loss, often perceiving calls against their team as unfair. 
 2. **Call-in show demographics**: People who are motivated enough to call into a sports talk show immediately following a loss are usually experiencing strong emotions (frustration and anger) regarding the outcome.
@@ -572,8 +572,8 @@ high_school_statistics-161,math-heavy,high_school_statistics,C,False,C,C,True,Tr
 
 Therefore, callers reacting specifically to the officiating after a loss are most likely to express extreme dissatisfaction with the referees, often feeling that the poor officiating cost them the game.
 
-Answer: C",False
-high_school_statistics-211,math-heavy,high_school_statistics,D,False,D,D,True,True,1,215,0,0,1.72,2.84,"To determine the best description of the power of a significance test, let's break down the definitions related to hypothesis testing:
+Answer: C"
+high_school_statistics-211,math-heavy,high_school_statistics,D,False,D,D,True,True,1,215,0,0,1.72,2.84,False,"To determine the best description of the power of a significance test, let's break down the definitions related to hypothesis testing:
 
 1. **Type I error ($\alpha$):** The probability of rejecting the null hypothesis when it is actually true (a false positive).
 2. **Type II error ($\beta$):** The probability of failing to reject (accepting) the null hypothesis when it is actually false (a false negative).
@@ -585,8 +585,8 @@ Looking at the given options:
 * C is the definition of a Type II error ($\beta$).
 * D accurately describes the statistical power of a test ($1 - \beta$).
 
-Answer: D",False
-high_school_physics-11,math-heavy,high_school_physics,D,True,D,D,True,True,1,717,0,0,0.68,3.76,"To determine which method would NOT balance the see-saw, let's analyze the initial state and the conditions for balance using torque.
+Answer: D"
+high_school_physics-11,math-heavy,high_school_physics,D,True,D,D,True,True,1,717,0,0,0.68,3.76,False,"To determine which method would NOT balance the see-saw, let's analyze the initial state and the conditions for balance using torque.
 
 Let:
 - The mass of the girl be $m_G = m$.
@@ -627,8 +627,8 @@ Now let's evaluate each option:
   Boy's new torque = $2m \cdot (d/2) = md$.
   Since $1.5md \neq md$, the torques are still unbalanced ($1.5md > md$), so this **would NOT** balance the see-saw.
 
-Answer: D",False
-high_school_physics-12,math-heavy,high_school_physics,D,False,D,D,True,True,1,320,0,0,1.19,2.21,"To determine the primary reason for the mixture reaching a uniform temperature, let's break down the process at the molecular level:
+Answer: D"
+high_school_physics-12,math-heavy,high_school_physics,D,False,D,D,True,True,1,320,0,0,1.19,2.21,False,"To determine the primary reason for the mixture reaching a uniform temperature, let's break down the process at the molecular level:
 
 1. **Temperature and Kinetic Energy:** Temperature is a measure of the average kinetic energy of the particles in a substance. Hot water has molecules with a higher average kinetic energy, while cold alcohol has molecules with a lower average kinetic energy.
 2. **Molecular Collisions:** When the two liquids are mixed, the molecules of the hot water and the cold alcohol are in constant random motion and collide with one another. 
@@ -641,8 +641,8 @@ Evaluating the given options based on this analysis:
 * **C** incorrectly attributes the primary heat transfer mechanism to thermal radiation rather than direct molecular collisions (conduction/mixing).
 * **D** accurately describes the molecular-level collision and energy transfer process that leads to equal average kinetic energy (thermal equilibrium).
 
-Answer: D",False
-high_school_physics-15,math-heavy,high_school_physics,A,True,A,A,True,True,1,194,0,0,1.84,2.34,"To find the electric field below an infinitely large plane carrying a uniform positive charge density $\sigma$, we can analyze the symmetry of the system.
+Answer: D"
+high_school_physics-15,math-heavy,high_school_physics,A,True,A,A,True,True,1,194,0,0,1.84,2.34,False,"To find the electric field below an infinitely large plane carrying a uniform positive charge density $\sigma$, we can analyze the symmetry of the system.
 
 1. **Symmetry of an infinite plane of charge:** An infinite plane of charge creates an electric field that points perpendicularly away from the plane on both sides (if $\sigma > 0$). 
 2. **Magnitude:** The magnitude of the electric field produced by an infinite sheet of charge is constant at any distance from the plane and is given by $E = \frac{\sigma}{2\varepsilon_0}$.
@@ -650,8 +650,8 @@ high_school_physics-15,math-heavy,high_school_physics,A,True,A,A,True,True,1,194
 
 Therefore, the magnitude is $\frac{\sigma}{2\varepsilon_0}$ and the direction is down.
 
-Answer: A",False
-high_school_physics-34,math-heavy,high_school_physics,C,False,A,A,False,False,1,553,0,0,0.61,2.24,"Let's analyze each statement step by step, keeping in mind that **air resistance is not negligible**:
+Answer: A"
+high_school_physics-34,math-heavy,high_school_physics,C,False,A,A,False,False,1,553,0,0,0.61,2.24,False,"Let's analyze each statement step by step, keeping in mind that **air resistance is not negligible**:
 
 1. **Statement I: The ball’s speed is zero at the highest point.**
    - Regardless of whether air resistance is present or not, when an object is tossed straight up and reaches its maximum height, it must momentarily stop before reversing its direction of motion. Therefore, its velocity and speed at the highest point are indeed zero. **Statement I is true.**
@@ -668,8 +668,8 @@ high_school_physics-34,math-heavy,high_school_physics,C,False,A,A,False,False,1,
 
 Since only Statement I is true:
 
-Answer: A",False
-high_school_physics-56,math-heavy,high_school_physics,C,True,C,C,True,True,1,447,0,0,1.73,3.1,"To find the position of the body at $t = 11$ seconds, we can break the motion down into two time intervals:
+Answer: A"
+high_school_physics-56,math-heavy,high_school_physics,C,True,C,C,True,True,1,447,0,0,1.73,3.1,False,"To find the position of the body at $t = 11$ seconds, we can break the motion down into two time intervals:
 
 **Interval 1: From $t = 0$ to $t = 1$ second**
 * The body moves with a constant speed $v = 24\text{ m/s}$ in the positive x direction.
@@ -690,8 +690,8 @@ high_school_physics-56,math-heavy,high_school_physics,C,True,C,C,True,True,1,447
 
 Thus, the position of the body at $t = 11$ seconds is $-36\text{ meters}$.
 
-Answer: C",False
-high_school_physics-74,math-heavy,high_school_physics,A,True,A,A,True,True,1,253,0,0,1.43,2.44,"To determine the correct condition for the net electric flux through a closed surface, let's recall **Gauss's Law** in electrostatics.
+Answer: C"
+high_school_physics-74,math-heavy,high_school_physics,A,True,A,A,True,True,1,253,0,0,1.43,2.44,False,"To determine the correct condition for the net electric flux through a closed surface, let's recall **Gauss's Law** in electrostatics.
 
 Gauss's Law states that the net electric flux $\Phi_E$ through any closed surface (a Gaussian surface) is equal to the total net charge $Q_{\text{enclosed}}$ enclosed by that surface divided by the permittivity of free space $\varepsilon_0$:
 $$\Phi_E = \frac{Q_{\text{enclosed}}}{\varepsilon_0}$$
@@ -702,8 +702,8 @@ Symmetry is often used to *calculate* the electric flux easily by pulling the el
 
 Therefore, the net electric flux is proportional to the enclosed charge under any conditions.
 
-Answer: A",False
-high_school_physics-101,math-heavy,high_school_physics,C,True,C,C,True,True,1,271,0,0,1.72,2.03,"To determine which change increases the widths of the fringes in a double-slit interference experiment, we can look at the formula for the fringe width (or fringe separation), $\Delta y$:
+Answer: A"
+high_school_physics-101,math-heavy,high_school_physics,C,True,C,C,True,True,1,271,0,0,1.72,2.03,False,"To determine which change increases the widths of the fringes in a double-slit interference experiment, we can look at the formula for the fringe width (or fringe separation), $\Delta y$:
 
 $$\Delta y = \frac{\lambda L}{d}$$
 
@@ -721,8 +721,8 @@ Let's evaluate each option based on this formula:
 
 Therefore, moving the slits closer together increases the widths of the fringes.
 
-Answer: C",False
-high_school_physics-142,math-heavy,high_school_physics,C,False,C,C,True,True,1,334,0,0,1.44,2.0,"Let's analyze the situation step by step:
+Answer: C"
+high_school_physics-142,math-heavy,high_school_physics,C,False,C,C,True,True,1,334,0,0,1.44,2.0,False,"Let's analyze the situation step by step:
 
 1. **Analyze the components**: 
    - Sphere 1: A nonconducting sphere with a net positive charge of $+Q$.
@@ -739,8 +739,8 @@ high_school_physics-142,math-heavy,high_school_physics,C,False,C,C,True,True,1,3
    - Because the induced negative charges on the conductor are closer to the positive sphere than the induced positive charges, the attractive force between the positive sphere and the closer negative charges is stronger than the repulsive force between the positive sphere and the farther positive charges. 
    - Consequently, the net electrostatic force between a charged object and a neutral object (due to induction) is always **attractive**. (C is True, D is False)
 
-Answer: C",False
-high_school_physics-147,math-heavy,high_school_physics,D,True,C,D,False,True,293,625,0,0,2.68,3.24,"To determine the cause of the large percent difference, let's analyze the situation step by step:
+Answer: C"
+high_school_physics-147,math-heavy,high_school_physics,D,True,C,D,False,True,293,625,0,0,2.68,3.24,True,"To determine the cause of the large percent difference, let's analyze the situation step by step:
 
 1. **Understand the scenario:** Students are dropping a tennis ball from a height of 6 meters. They calculate a *predicted velocity* using the standard kinematic equation for constant acceleration due to gravity ($v = \sqrt{2gd}$). 
 2. **Compare predicted vs. measured:** The predicted velocity is *20% higher* than the actual velocity measured by the photogate. This means the actual (measured) speed of the ball is significantly *slower* than what pure free-fall theory predicts.
@@ -757,8 +757,8 @@ high_school_physics-147,math-heavy,high_school_physics,D,True,C,D,False,True,293
 
    Thus, the acceleration of the ball varies (specifically, decreases) as its velocity increases due to air resistance.
 
-Answer: D",True
-high_school_physics-149,math-heavy,high_school_physics,D,True,D,D,True,True,1,462,0,0,2.29,1.91,"To find the maximum mass of a person that can safely go on the ride without falling, let's analyze the forces acting on a person of mass $m$ standing against the wall of the Gravitron.
+Answer: D"
+high_school_physics-149,math-heavy,high_school_physics,D,True,D,D,True,True,1,462,0,0,2.29,1.91,False,"To find the maximum mass of a person that can safely go on the ride without falling, let's analyze the forces acting on a person of mass $m$ standing against the wall of the Gravitron.
 
 1. **Centripetal Force ($F_c$):** 
    As the cylinder rotates with a tangential speed $v$ at a radius $R$, the wall exerts a normal force $N$ on the person to provide the necessary centripetal force:
@@ -785,8 +785,8 @@ high_school_physics-149,math-heavy,high_school_physics,D,True,D,D,True,True,1,46
 
 Since none of the options A, B, or C provide a valid mass limit (in fact, mass cancels out of the equation entirely), the correct choice is ""None of the above.""
 
-Answer: D",False
-college_mathematics-13,math-heavy,college_mathematics,B,True,,A,False,False,287,278,0,0,1.84,2.77,"To find the minimum number of teams required so that no student is the teammate of someone they dislike, we can model this problem using graph theory. 
+Answer: D"
+college_mathematics-13,math-heavy,college_mathematics,B,True,,A,False,False,287,278,0,0,1.84,2.77,True,"To find the minimum number of teams required so that no student is the teammate of someone they dislike, we can model this problem using graph theory. 
 
 Let the students be the vertices of a directed graph. A directed edge from student $A$ to student $B$ exists if $A$ dislikes $B$. Since each student dislikes exactly three classmates, the out-degree of every vertex in this graph is 3. 
 
@@ -800,8 +800,8 @@ $$\Delta + 1 = 3 + 1 = 4$$
 
 Thus, 4 teams are sufficient to ensure that no student is teamed up with someone they dislike.
 
-Answer: A",True
-college_mathematics-15,math-heavy,college_mathematics,D,True,A,D,False,True,1,398,0,0,2.09,1.74,"To determine which statements must be true, let's analyze each one individually:
+Answer: A"
+college_mathematics-15,math-heavy,college_mathematics,D,True,A,D,False,True,1,398,0,0,2.09,1.74,False,"To determine which statements must be true, let's analyze each one individually:
 
 * **Statement I:** ""If $K$ is compact, then every continuous real-valued function defined on $K$ is bounded.""
   * *Analysis:* This is a direct application of the Extreme Value Theorem (or boundedness theorem) in topology and real analysis. A continuous function on a compact metric space (or compact subset of $\mathbb{R}^n$) is always bounded and attains its maximum and minimum. Therefore, Statement I is **true**.
@@ -814,8 +814,8 @@ college_mathematics-15,math-heavy,college_mathematics,D,True,A,D,False,True,1,39
 
 Since Statements I and II are true, and Statement III is false, the correct combination is I and II only.
 
-Answer: D",False
-college_mathematics-18,math-heavy,college_mathematics,D,True,B,B,False,False,1,1068,0,0,1.78,4.45,"Let's analyze each statement step by step, keeping in mind that $A \subsetneq B \subsetneq C$.
+Answer: D"
+college_mathematics-18,math-heavy,college_mathematics,D,True,B,B,False,False,1,1068,0,0,1.78,4.45,False,"Let's analyze each statement step by step, keeping in mind that $A \subsetneq B \subsetneq C$.
 
 **I. If $A$ and $C$ are connected, then $B$ is connected.**
 This statement is **false**. Counterexample: Let $X = \mathbb{R}$ with the standard topology. Let $A = [0, 1]$, $C = [0, 1] \cup [2, 3]$, and $B = [0, 1] \cup \{2\}$. 
@@ -834,8 +834,8 @@ This statement is **true**. The Hausdorff property (or $T_2$ separation axiom) i
 
 Therefore, only statement III is true.
 
-Answer: B",False
-college_mathematics-23,math-heavy,college_mathematics,A,True,A,A,True,True,328,471,0,0,1.88,5.67,"To find the probability of rolling a 5 on the first roll and a 6 on the second roll, we first need to determine the probability of rolling each individual number on the counterfeit die.
+Answer: B"
+college_mathematics-23,math-heavy,college_mathematics,A,True,A,A,True,True,328,471,0,0,1.88,5.67,True,"To find the probability of rolling a 5 on the first roll and a 6 on the second roll, we first need to determine the probability of rolling each individual number on the counterfeit die.
 
 1. **Identify the outcomes and their relative probabilities:**
    - The possible outcomes are the numbers 1 through 6.
@@ -860,8 +860,8 @@ college_mathematics-23,math-heavy,college_mathematics,A,True,A,A,True,True,328,4
      $$\text{P(5 on 1st) and P(6 on 2nd)} = \text{P(5)} \times \text{P(6)}$$
      $$\frac{1}{9} \times \frac{2}{9} = \frac{2}{81}$$
 
-Answer: A",True
-college_mathematics-39,math-heavy,college_mathematics,C,True,C,C,True,True,226,324,0,0,2.56,2.59,"To find the maximum number of acute angles in a convex $n$-gon for $n = 10$, we can use the properties of the exterior angles of a convex polygon.
+Answer: A"
+college_mathematics-39,math-heavy,college_mathematics,C,True,C,C,True,True,226,324,0,0,2.56,2.59,True,"To find the maximum number of acute angles in a convex $n$-gon for $n = 10$, we can use the properties of the exterior angles of a convex polygon.
 
 1. The sum of the exterior angles of any convex $n$-gon is always $360^\circ$.
 2. An interior angle is acute if and only if its corresponding exterior angle is obtuse (i.e., greater than $90^\circ$).
@@ -876,8 +876,8 @@ college_mathematics-39,math-heavy,college_mathematics,C,True,C,C,True,True,226,3
 
 Since $k$ must be an integer, the maximum possible value for $k$ is $3$.
 
-Answer: C",True
-college_mathematics-53,math-heavy,college_mathematics,C,True,C,C,True,True,1,399,0,0,1.94,1.95,"To find the area of the equilateral triangle, we can use the geometric relationships between the triangle and its inscribed circle (incircle).
+Answer: C"
+college_mathematics-53,math-heavy,college_mathematics,C,True,C,C,True,True,1,399,0,0,1.94,1.95,False,"To find the area of the equilateral triangle, we can use the geometric relationships between the triangle and its inscribed circle (incircle).
 
 1. **Understand the properties of an equilateral triangle and its incircle:**
    - Let the radius of the inscribed circle be $r = 2$.
@@ -902,8 +902,8 @@ college_mathematics-53,math-heavy,college_mathematics,C,True,C,C,True,True,1,399
 
 Comparing this result to the given options, we find it matches option C.
 
-Answer: C",False
-college_mathematics-69,math-heavy,college_mathematics,A,True,A,A,True,True,542,752,0,0,3.46,2.97,"To find out what day of the week it will be $10^{10^{10}}$ days from today (Wednesday), we need to determine the remainder when $10^{10^{10}}$ is divided by 7, since the days of the week repeat in a 7-day cycle.
+Answer: C"
+college_mathematics-69,math-heavy,college_mathematics,A,True,A,A,True,True,542,752,0,0,3.46,2.97,True,"To find out what day of the week it will be $10^{10^{10}}$ days from today (Wednesday), we need to determine the remainder when $10^{10^{10}}$ is divided by 7, since the days of the week repeat in a 7-day cycle.
 
 Step 1: Understand the repeating cycle.
 There are 7 days in a week. We need to find $10^{10^{10}} \pmod 7$.
@@ -943,8 +943,8 @@ Since the remainder is 4, we count 4 days forward from Wednesday:
 - 3 days forward: Saturday
 - 4 days forward: Sunday
 
-Answer: A",True
-college_mathematics-71,math-heavy,college_mathematics,D,True,D,D,True,True,616,1176,0,0,2.13,3.64,"To determine which statement is FALSE, let's analyze the given system of linear equations by writing down its augmented matrix and performing Gaussian elimination.
+Answer: A"
+college_mathematics-71,math-heavy,college_mathematics,D,True,D,D,True,True,616,1176,0,0,2.13,3.64,True,"To determine which statement is FALSE, let's analyze the given system of linear equations by writing down its augmented matrix and performing Gaussian elimination.
 
 The system of equations is:
 1) $w + 3x + 2y + 2z = 0$
@@ -1002,8 +1002,8 @@ Now let's evaluate the options:
 
 Therefore, statement D is FALSE.
 
-Answer: D",True
-college_mathematics-73,math-heavy,college_mathematics,D,True,D,D,True,True,382,582,0,0,1.9,3.12,"To determine which statements are true, let's analyze the given characteristic polynomial of the $3 \times 3$ matrix $A$:
+Answer: D"
+college_mathematics-73,math-heavy,college_mathematics,D,True,D,D,True,True,382,582,0,0,1.9,3.12,True,"To determine which statements are true, let's analyze the given characteristic polynomial of the $3 \times 3$ matrix $A$:
 
 $$P(\lambda) = \det(A - \lambda I) = -\lambda^3 + 3\lambda^2 + \lambda - 3$$
 
@@ -1030,8 +1030,8 @@ Comparing this with the given polynomial $-\lambda^3 + 3\lambda^2 + \lambda - 3$
 
 Since statements I and II are true, the correct option is D.
 
-Answer: D",True
-college_mathematics-87,math-heavy,college_mathematics,C,True,B,C,False,True,367,1181,0,0,3.2,4.26,"To find the number of positive solutions to the equation $\cos(97x) = x$, we can analyze the behavior of the two functions $f(x) = \cos(97x)$ and $g(x) = x$ for $x > 0$.
+Answer: D"
+college_mathematics-87,math-heavy,college_mathematics,C,True,B,C,False,True,367,1181,0,0,3.2,4.26,True,"To find the number of positive solutions to the equation $\cos(97x) = x$, we can analyze the behavior of the two functions $f(x) = \cos(97x)$ and $g(x) = x$ for $x > 0$.
 
 1. **Range of the functions:**
    - The function $f(x) = \cos(97x)$ oscillates between $-1$ and $1$ for all real $x$. Therefore, any solution $x$ must lie in the closed interval $[-1, 1]$.
@@ -1063,8 +1063,8 @@ Let's double check:
 - Here $k = 97$. $\frac{97}{2\pi} \approx 15.438$.
 - $2 \times 15 + 1 = 31$.
 
-Answer: C",True
-high_school_world_history-16,non-math,high_school_world_history,A,False,A,A,True,True,1,348,0,0,1.37,1.77,"To determine the long-term effects of Otto von Bismarck's 1884 speech and policies, let's break down the context:
+Answer: C"
+high_school_world_history-16,non-math,high_school_world_history,A,False,A,A,True,True,1,348,0,0,1.37,1.77,False,"To determine the long-term effects of Otto von Bismarck's 1884 speech and policies, let's break down the context:
 
 1. **Context of the Speech:** Otto von Bismarck, the Chancellor of the German Empire, is addressing the vulnerability of workers and the inadequacy of traditional poor relief. In response to these concerns (and to undercut the appeal of socialism among the working class), Bismarck introduced the world's first modern welfare state in the 1880s, which included accident insurance, sickness insurance, and old-age and disability insurance.
 
@@ -1076,8 +1076,8 @@ high_school_world_history-16,non-math,high_school_world_history,A,False,A,A,True
 
 Therefore, the most direct long-term effect of Bismarck's pioneering social legislation was the adoption of similar social welfare and insurance programs across Europe.
 
-Answer: A",False
-high_school_world_history-24,non-math,high_school_world_history,B,False,B,B,True,True,1,500,0,0,0.68,5.31,"To determine which factor led directly to the development of the economic system described in the journal, let's analyze the passage and the context:
+Answer: A"
+high_school_world_history-24,non-math,high_school_world_history,B,False,B,B,True,True,1,500,0,0,0.68,5.31,False,"To determine which factor led directly to the development of the economic system described in the journal, let's analyze the passage and the context:
 
 1. **Passage Analysis:** Ibn Battuta describes 'Aden as a major port visited by ""large vessels from Kinbayat [Cambay], Kawlam [Quilon], Calicut and many other Malabar ports [on the south-west coast of India]."" He notes the presence of Indian and Egyptian merchants, immensely rich traders owning large ships, and an economy entirely driven by commerce, shipping, and trade.
 2. **Contextual Analysis:** This text describes the thriving maritime trade network of the Indian Ocean during the 14th century, which connected the Middle East (Egypt/Arabia) with India and beyond. 
@@ -1091,8 +1091,8 @@ Wait, let's re-evaluate standard AP World History questions of this type. Often,
 
 Let's check if the question implies meteorological phenomena (monsoons) as the underlying engine of Indian Ocean trade networks. Yes, the predictable seasonal reversal of the monsoon winds is the classic meteorological phenomenon that led directly to the development of Indian Ocean maritime trade systems.
 
-Answer: B",False
-high_school_world_history-48,non-math,high_school_world_history,C,False,C,C,True,True,1,246,0,0,1.53,2.27,"To determine why the Chinese did not lead in the innovation of gunpowder weaponry according to the passage, let's break down the text step by step:
+Answer: B"
+high_school_world_history-48,non-math,high_school_world_history,C,False,C,C,True,True,1,246,0,0,1.53,2.27,False,"To determine why the Chinese did not lead in the innovation of gunpowder weaponry according to the passage, let's break down the text step by step:
 
 1. The passage explains that Western Europe used early, heavy cannons because they were useful for ""protracted sieges,"" prompting governments to pay for their improvement.
 2. In contrast, China was threatened primarily by ""highly mobile steppe nomads.""
@@ -1105,8 +1105,8 @@ Looking at the options:
 * **C** accurately reflects the text's explanation that they focused on combating steppe nomads and developed alternatives (horse archers) better suited to that specific military need, rather than heavy gunpowder weapons.
 * **D** contradicts the text, as Europe (not China) is described as paying for the initial expensive experimentation.
 
-Answer: C",False
-high_school_world_history-95,non-math,high_school_world_history,A,False,A,A,True,True,1,367,0,0,2.83,3.62,"To determine the most common political significance of conflict between states to the rulers of early civilizations, let's analyze the given text and the options:
+Answer: C"
+high_school_world_history-95,non-math,high_school_world_history,A,False,A,A,True,True,1,367,0,0,2.83,3.62,False,"To determine the most common political significance of conflict between states to the rulers of early civilizations, let's analyze the given text and the options:
 
 1. **Analyze the text:** In the passage, Sanehat describes how his successful military campaigns (overcoming lands, destroying fields, capturing cattle and inhabitants) earned him the love, trust, and high favor of the ruler of Syria (""Thus my excellence was in his heart; he loved me and he knew my valor... he set me at the head of his sons""). The ruler's favor and the protagonist's promotion directly stem from his military prowess and victories.
 2. **Evaluate the options in a historical context:**
@@ -1117,8 +1117,8 @@ high_school_world_history-95,non-math,high_school_world_history,A,False,A,A,True
 
 Therefore, military victories and the display of valor directly translated into political standing, favor, and legitimacy for leaders and their chief commanders.
 
-Answer: A",False
-high_school_world_history-140,non-math,high_school_world_history,C,False,C,C,True,True,1,299,0,0,2.02,2.51,"To determine which option best contradicts the argument that the caste system imposed rigid economic and social roles on Indian society, let's analyze each choice:
+Answer: A"
+high_school_world_history-140,non-math,high_school_world_history,C,False,C,C,True,True,1,299,0,0,2.02,2.51,False,"To determine which option best contradicts the argument that the caste system imposed rigid economic and social roles on Indian society, let's analyze each choice:
 
 * **A. For there is nothing better for a Kshatriya than a righteous battle:** This reinforces the traditional duties (dharma) associated with a specific caste (the warrior class, Kshatriya), thereby supporting the idea of rigid roles.
 * **B. The four divisions of human society are created by me [Krishna]:** This directly references the divine origin of the *varnas* (caste system), reinforcing the traditional hierarchy and its rigidity.
@@ -1127,8 +1127,8 @@ high_school_world_history-140,non-math,high_school_world_history,C,False,C,C,Tru
 
 Option C provides evidence that individuals could transcend the rigid limitations often associated with traditional caste and social boundaries during the period, making it the best counter-argument.
 
-Answer: C",False
-high_school_world_history-144,non-math,high_school_world_history,B,False,B,B,True,True,1,221,0,0,1.71,2.56,"To determine which statement is true of the speaker's religion based on the quotation, let's analyze the text step by step:
+Answer: C"
+high_school_world_history-144,non-math,high_school_world_history,B,False,B,B,True,True,1,221,0,0,1.71,2.56,False,"To determine which statement is true of the speaker's religion based on the quotation, let's analyze the text step by step:
 
 1. **Analyze the text:** The quote mentions, ""To him I shall come when I go beyond this life, and to him will come he who has faith and doubts not.""
 2. **Evaluate option A:** The text does not mention rituals; it focuses on the Spirit (Brahman) and having faith.
@@ -1138,16 +1138,16 @@ high_school_world_history-144,non-math,high_school_world_history,B,False,B,B,Tru
 
 Therefore, the statement that aligns best with the text is that there is an expectation of an afterlife.
 
-Answer: B",False
-high_school_world_history-146,non-math,high_school_world_history,C,False,C,C,True,True,1,178,0,0,0.69,2.42,"To determine who was allowed to participate in the Greek democratic process (specifically in Athens during the time of Thucydides around 415 B.C.E.):
+Answer: B"
+high_school_world_history-146,non-math,high_school_world_history,C,False,C,C,True,True,1,178,0,0,0.69,2.42,False,"To determine who was allowed to participate in the Greek democratic process (specifically in Athens during the time of Thucydides around 415 B.C.E.):
 
 1. **Women's Rights:** In ancient Greek democracies, such as Athens, women were excluded from political participation, voting, and holding public office. Therefore, options involving women (B and D) are incorrect.
 2. **Citizenship Requirements:** While the democracy favored the many and allowed advancement based on merit rather than social class or poverty, political participation was strictly limited to adult males who held full citizenship. Non-citizens (such as metics or resident aliens), women, and enslaved people were excluded. In Athens, citizenship was primarily inherited by birth from citizen parents.
 
 Thus, the group allowed to participate consisted of adult men who were citizens of the state by birth.
 
-Answer: C",False
-high_school_world_history-148,non-math,high_school_world_history,B,False,B,B,True,True,1,282,0,0,2.01,2.17,"To determine which statement is most supported by the discussion of Uruk in the second paragraph, let's analyze the text step by step:
+Answer: C"
+high_school_world_history-148,non-math,high_school_world_history,B,False,B,B,True,True,1,282,0,0,2.01,2.17,False,"To determine which statement is most supported by the discussion of Uruk in the second paragraph, let's analyze the text step by step:
 
 1. **Analyze the text regarding Uruk's features:**
    - The text mentions the ""great rampart,"" the ""outer walls which gleam with the brilliance of copper,"" and the ""inner wall,"" showing that Uruk had strong fortifications, which contradicts option A.
@@ -1158,8 +1158,8 @@ high_school_world_history-148,non-math,high_school_world_history,B,False,B,B,Tru
 2. **Conclusion:** 
    The mention of the temple of Ishtar and the sacred sanctuary directly supports the idea that ancient cities featured areas for worshipping their patron deities.
 
-Answer: B",False
-high_school_world_history-163,non-math,high_school_world_history,C,False,C,C,True,True,1,342,0,0,1.24,3.38,"To determine the correct answer, let's analyze the characteristics of the Tang and Song dynasties in relation to the options provided:
+Answer: B"
+high_school_world_history-163,non-math,high_school_world_history,C,False,C,C,True,True,1,342,0,0,1.24,3.38,False,"To determine the correct answer, let's analyze the characteristics of the Tang and Song dynasties in relation to the options provided:
 
 1. **Context of the poem:** The poem, Du Fu's ""Ballad of the Army Carts"" (ca. 750 C.E., during the Tang dynasty), critiques the aggressive military expansion and continuous warfare of the Tang (""the Martial Emperor's territorial ambitions have yet to crest""). 
 2. **Tang Foreign Policy:** The Tang dynasty was characterized by aggressive military expansion, territorial conquest, and maintaining a massive standing army, which often led to immense hardships for the peasantry, as depicted in the poem.
@@ -1170,8 +1170,8 @@ high_school_world_history-163,non-math,high_school_world_history,C,False,C,C,Tru
    - C is correct because the Song pursued a notably less expansive (and more defensive) foreign policy than the Tang.
    - D is incorrect because the Song dynasty was founded by internal military commanders (Zhao Kuangyin), whereas later dynasties like the Yuan (Mongols) and Qing (Manchus) came from outside China proper.
 
-Answer: C",False
-high_school_world_history-182,non-math,high_school_world_history,C,False,C,C,True,True,1,355,0,0,1.89,3.2,"To determine which broad development the passage is most closely related to, let's break down the context:
+Answer: C"
+high_school_world_history-182,non-math,high_school_world_history,C,False,C,C,True,True,1,355,0,0,1.89,3.2,False,"To determine which broad development the passage is most closely related to, let's break down the context:
 
 1. **Analyze the source:** The passage is an excerpt from Lin Zexu's 1839 letter to Queen Victoria regarding the trade of opium. Lin Zexu is condemning British merchants for flooding China with opium in pursuit of financial gain, noting the hypocrisy that opium is banned in Britain while being pushed onto China. This precedes the First Opium War.
 2. **Evaluate the options:**
@@ -1182,8 +1182,8 @@ high_school_world_history-182,non-math,high_school_world_history,C,False,C,C,Tru
 
 Therefore, the passage best illustrates the unequal economic relationship and exploitation characteristic of Europe's economic domination of China.
 
-Answer: C",False
-philosophy-30,non-math,philosophy,A,False,A,A,True,True,1,183,0,0,1.57,2.43,"To determine Leo Tolstoy's definition of art among the given choices, we can look at his famous treatise on the subject, appropriately titled *What is Art?* (1897). 
+Answer: C"
+philosophy-30,non-math,philosophy,A,False,A,A,True,True,1,183,0,0,1.57,2.43,False,"To determine Leo Tolstoy's definition of art among the given choices, we can look at his famous treatise on the subject, appropriately titled *What is Art?* (1897). 
 
 In this work, Tolstoy defines art not as mere form, representation, or abstraction, but fundamentally as a means of communication and the transmission of feelings. He states that art is a human activity consisting in this, that one man consciously, by means of certain external signs, hands on to others feelings he has lived through, and that other people are infected by these feelings and also experience them. In short, Tolstoy views art primarily as the **expression** (and communication) of human emotion.
 
@@ -1195,8 +1195,8 @@ D. abstract
 
 Tolstoy's view aligns most closely with art as an expression of emotion.
 
-Answer: A",False
-philosophy-105,non-math,philosophy,C,False,C,C,True,True,1,328,0,0,1.66,2.05,"To determine the correct answer, let's analyze David Gauthier's approach to practical rationality and deliberative justification, particularly in the context of moral theory and his work *Morals by Agreement*.
+Answer: A"
+philosophy-105,non-math,philosophy,C,False,C,C,True,True,1,328,0,0,1.66,2.05,False,"To determine the correct answer, let's analyze David Gauthier's approach to practical rationality and deliberative justification, particularly in the context of moral theory and his work *Morals by Agreement*.
 
 Critics often argue that standard models of deliberative justification (especially those rooted in rational choice theory or economic maximization) are incomplete because they may fail to capture moral constraints or other-regarding concerns. In response to such claims regarding the limitations or incompleteness of deliberative justification, Gauthier defends the capacity of deliberative justification—specifically grounded in constrained maximization—to adequately resolve dilemmas of interaction (like the Prisoner's Dilemma) and provide a rational foundation for morality. He maintains that deliberative justification, properly understood, is successful (""works"") in bridging the gap between non-moral rationality and moral compliance without needing to appeal to external, non-deliberative forces.
 
@@ -1208,13 +1208,13 @@ Looking at the options:
 
 Therefore, the most accurate response among the choices provided is that Gauthier maintains that deliberative justification is sufficient and effective.
 
-Answer: C",False
-philosophy-160,non-math,philosophy,C,False,C,C,True,True,1,164,0,0,2.05,2.75,"To determine the most practical branch of philosophy according to Cicero, we can look at his philosophical works, particularly *De Officiis* (On Duties). 
+Answer: C"
+philosophy-160,non-math,philosophy,C,False,C,C,True,True,1,164,0,0,2.05,2.75,False,"To determine the most practical branch of philosophy according to Cicero, we can look at his philosophical works, particularly *De Officiis* (On Duties). 
 
 In *De Officiis*, Cicero extensively discusses the concept of moral duties (*officia*), which focuses on how individuals ought to behave in daily life, interact with others, and contribute to society. While logic and natural science deal with abstract knowledge and the workings of the universe, and expedience (when separated from moral goodness) is rejected by Cicero as genuinely practical in the highest sense, the study of **moral duties** provides the concrete, applicable rules for living a virtuous and useful life. Therefore, moral philosophy (specifically the study of duties) was considered by him to be of the highest practical value for citizens and statesmen.
 
-Answer: C",False
-philosophy-185,non-math,philosophy,C,False,C,C,True,True,1,312,0,0,0.8,2.77,"To determine the correct answer, let's analyze the philosophical claims of G.E. Moore regarding the definition of ""good.""
+Answer: C"
+philosophy-185,non-math,philosophy,C,False,C,C,True,True,1,312,0,0,0.8,2.77,False,"To determine the correct answer, let's analyze the philosophical claims of G.E. Moore regarding the definition of ""good.""
 
 1. **G.E. Moore's Metaethics**: In his seminal work *Principia Ethica* (1903), G.E. Moore argues that ""good"" is a simple, unanalyzable, non-natural property. Therefore, it cannot be defined by breaking it down into other properties (such as ""pleasurable,"" ""desired,"" or ""approved of"").
 2. **The Naturalistic Fallacy**: Moore argued that philosophers who try to define ""good"" in terms of natural properties (like happiness or survival) or metaphysical properties commit a fundamental logical error, which he famously named **the naturalistic fallacy**. 
@@ -1226,8 +1226,8 @@ philosophy-185,non-math,philosophy,C,False,C,C,True,True,1,312,0,0,0.8,2.77,"To 
 
 Therefore, the correct choice is C.
 
-Answer: C",False
-philosophy-218,non-math,philosophy,B,False,B,B,True,True,1,367,0,0,1.26,3.02,"To determine the correct answer, let's analyze Plato's epistemology and his distinction between mere conceptual understanding (or belief/opinion) and the higher knowledge of pure reason.
+Answer: C"
+philosophy-218,non-math,philosophy,B,False,B,B,True,True,1,367,0,0,1.26,3.02,False,"To determine the correct answer, let's analyze Plato's epistemology and his distinction between mere conceptual understanding (or belief/opinion) and the higher knowledge of pure reason.
 
 1. **Plato's Epistemology:** In dialogues like the *Republic* (specifically regarding the Divided Line and the Theory of Forms), Plato argues that true knowledge (*episteme*) goes beyond merely recognizing empirical examples or holding correct opinions about sensible objects. 
 2. **Conceptual Understanding vs. Pure Reason:** Knowing that something is a certain kind of thing (e.g., recognizing a beautiful object or a just act) is a lower form of cognition. Pure reason, however, grasps the Forms themselves.
@@ -1241,8 +1241,8 @@ Looking at the options:
 
 Therefore, knowing the *logos* or rationale of the thing is the superior form of knowledge in Plato's view.
 
-Answer: B",False
-philosophy-232,non-math,philosophy,B,False,B,B,True,True,1,246,0,0,1.68,2.57,"To determine Joseph Butler's view on acting virtuously, we need to look at his moral philosophy, particularly as outlined in his *Fifteen Sermons Preached at the Rolls Chapel*.
+Answer: B"
+philosophy-232,non-math,philosophy,B,False,B,B,True,True,1,246,0,0,1.68,2.57,False,"To determine Joseph Butler's view on acting virtuously, we need to look at his moral philosophy, particularly as outlined in his *Fifteen Sermons Preached at the Rolls Chapel*.
 
 1. **Butler's Moral Psychology**: Butler argues that human nature is structured hierarchically. We have various particular passions and affections, and above them stand two overarching principles: *self-love* (the desire for our own long-term happiness) and *benevolence* (the desire for the good of others).
 2. **The Role of Conscience**: At the very apex of this moral hierarchy is *conscience*. For Butler, conscience is not merely one principle among many; it is the supreme authority, possessing a natural right to govern and superintend all other impulses, passions, and principles. 
@@ -1250,8 +1250,8 @@ philosophy-232,non-math,philosophy,B,False,B,B,True,True,1,246,0,0,1.68,2.57,"To
 
 Therefore, in Butler’s view, acting virtuously consists of acting in accordance with our highest inward principle (conscience).
 
-Answer: B",False
-philosophy-238,non-math,philosophy,A,False,A,A,True,True,1,226,0,0,1.11,4.22,"To determine the correct answer, let's analyze the philosophical views of Joel Feinberg on the objects of desires, particularly regarding hunger. 
+Answer: B"
+philosophy-238,non-math,philosophy,A,False,A,A,True,True,1,226,0,0,1.11,4.22,False,"To determine the correct answer, let's analyze the philosophical views of Joel Feinberg on the objects of desires, particularly regarding hunger. 
 
 In discussions of psychological egoism and the nature of desires (often referenced in Feinberg's famous essay ""Psychological Egoism""), Feinberg distinguishes between the object of an appetite or desire and the pleasant sensations that might accompany its fulfillment. 
 
@@ -1259,8 +1259,8 @@ When a person is hungry, the immediate and primary object of their desire is typ
 
 Therefore, hungry people typically desire to eat food (A), but not merely pleasant gustatory sensations as the primary object (B).
 
-Answer: A",False
-philosophy-254,non-math,philosophy,D,False,D,D,True,True,1,278,0,0,0.63,2.49,"To determine the correct answer, let's look at the philosophical arguments put forward by G.E.M. Anscombe in her seminal 1958 paper, ""Modern Moral Philosophy.""
+Answer: A"
+philosophy-254,non-math,philosophy,D,False,D,D,True,True,1,278,0,0,0.63,2.49,False,"To determine the correct answer, let's look at the philosophical arguments put forward by G.E.M. Anscombe in her seminal 1958 paper, ""Modern Moral Philosophy.""
 
 1. **Context of Anscombe's Argument:** Anscombe argues that modern moral philosophy is misguided because it relies heavily on concepts like ""moral obligation,"" ""moral duty,"" and ""right and wrong"" as categorical imperatives without having a coherent foundation for them.
 2. **Historical Derivation:** She asserts that these concepts historically make sense only within a legalistic framework—specifically, a divine law conception of ethics (where commands come from a divine lawgiver). 
@@ -1274,13 +1274,13 @@ D. divine law
 
 Anscombe explicitly links the root of ""obligation"" to the concept of legislation, specifically divine law.
 
-Answer: D",False
-philosophy-272,non-math,philosophy,B,False,B,B,True,True,1,164,0,0,2.35,4.38,"To determine which comparison Socrates uses to argue that he is obliged to obey the laws of Athens, let's look at Plato's dialogue *Crito*. 
+Answer: D"
+philosophy-272,non-math,philosophy,B,False,B,B,True,True,1,164,0,0,2.35,4.38,False,"To determine which comparison Socrates uses to argue that he is obliged to obey the laws of Athens, let's look at Plato's dialogue *Crito*. 
 
 In the *Crito*, the personified Laws of Athens speak to Socrates and argue that he has an implicit social contract with the city. They point out that Athens nurtured him, educated him, and allowed him to raise his family there—much like a mother and father bring up, nurture, and educate a child. Because the city gave him birth, nourishment, and education, he stands in a relation to his country and the laws that is even more and more to be revered than that of a mother and father. Therefore, he has a parental obligation to obey or persuade the city, just as a child must obey parents.
 
-Answer: B",False
-philosophy-299,non-math,philosophy,D,False,D,D,True,True,1,282,0,0,0.99,1.56,"To determine the correct answer, let's analyze John Stuart Mill's views on the proof of the principle of utility in his work *Utilitarianism* (specifically Chapter 4, ""Of What Sort of Proof the Principle of Utility is Susceptible""):
+Answer: B"
+philosophy-299,non-math,philosophy,D,False,D,D,True,True,1,282,0,0,0.99,1.56,False,"To determine the correct answer, let's analyze John Stuart Mill's views on the proof of the principle of utility in his work *Utilitarianism* (specifically Chapter 4, ""Of What Sort of Proof the Principle of Utility is Susceptible""):
 
 1. **Can it be proven directly?** Mill states that questions of ultimate ends do not admit of direct proof. To be proved to be good, something must be shown to be a means to something already admitted to be good without proof. Therefore, standard deductive proof is impossible for first principles.
 2. **Is this a unique problem?** Mill argues that this difficulty is not unique to utilitarianism or the principle of utility. *All* first principles—the starting points of knowledge and ethics—are incapable of proof in this traditional sense. As he writes, ""the beginning as well as the end of all inquiry"" must be accepted without proof.
@@ -1290,8 +1290,8 @@ philosophy-299,non-math,philosophy,D,False,D,D,True,True,1,282,0,0,0.99,1.56,"To
    * C is incorrect because Mill argues it is *not* a unique problem.
    * D is correct because Mill maintains that while the principle of utility cannot be proven by direct reasoning, this is a limitation shared by all foundational first principles in philosophy.
 
-Answer: D",False
-sociology-20,non-math,sociology,C,False,C,C,True,True,1,289,0,0,2.07,2.07,"To determine which policy the New Labour government (under Tony Blair and Gordon Brown, 1997–2010) did not pursue, let's evaluate each option in the context of their educational reforms:
+Answer: D"
+sociology-20,non-math,sociology,C,False,C,C,True,True,1,289,0,0,2.07,2.07,False,"To determine which policy the New Labour government (under Tony Blair and Gordon Brown, 1997–2010) did not pursue, let's evaluate each option in the context of their educational reforms:
 
 1. **Setting and streaming pupils by ability (Option A):** New Labour actually encouraged setting and streaming by ability within schools as part of their drive to raise academic standards and target teaching to different abilities.
 2. **Parental choice of school (Option B):** New Labour strongly promoted parental choice, diversity of school types (such as specialist schools and academies), and competition between schools.
@@ -1300,8 +1300,8 @@ sociology-20,non-math,sociology,C,False,C,C,True,True,1,289,0,0,2.07,2.07,"To de
 
 Therefore, the policy New Labour did not pursue was the supportive approach to failing LEAs, as they favored intervention, structural reform, and marketization over traditional LEA support.
 
-Answer: C",False
-sociology-46,non-math,sociology,B,False,B,B,True,True,1,396,0,0,0.64,2.53,"To determine why comprehensive schools in the 1960s did not eradicate class inequalities in education, let's evaluate each option based on the sociology of education:
+Answer: C"
+sociology-46,non-math,sociology,B,False,B,B,True,True,1,396,0,0,0.64,2.53,False,"To determine why comprehensive schools in the 1960s did not eradicate class inequalities in education, let's evaluate each option based on the sociology of education:
 
 * **A. they tended to recruit pupils from the inner cities and traditionally working class areas:** While demographics played a role, this alone does not explain why the comprehensive system *itself* failed to eradicate inequalities across the broader educational structure.
 * **B. selective schools could still 'cream off' the most able pupils, while the comprehensives put children into ability streams:** In many areas during and after the introduction of comprehensives, a selective grammar school system (or the continuation of the 11-plus) remained. Grammar schools took the highest-achieving pupils (often disproportionately middle-class), leaving comprehensive schools with a less able mix. Furthermore, within comprehensive schools, internal differentiation through ""streaming,"" ""banding,"" or ""setting"" often mirrored traditional class divides, placing working-class children disproportionately in lower streams.
@@ -1310,8 +1310,8 @@ sociology-46,non-math,sociology,B,False,B,B,True,True,1,396,0,0,0.64,2.53,"To de
 
 Therefore, option B accurately describes the structural and internal processes (creaming off and streaming) that perpetuated class inequalities despite the introduction of comprehensive schools.
 
-Answer: B",False
-sociology-62,non-math,sociology,D,False,D,D,True,True,1,179,0,0,3.08,1.2,"To determine the correct process by which individuals acquire a sense of identity and become members of society, let's evaluate the given options:
+Answer: B"
+sociology-62,non-math,sociology,D,False,D,D,True,True,1,179,0,0,3.08,1.2,False,"To determine the correct process by which individuals acquire a sense of identity and become members of society, let's evaluate the given options:
 
 1. **Rationalization**: A sociological concept coined by Max Weber referring to the replacement of traditions, values, and emotions with rationality and bureaucracy.
 2. **Colonization**: A process of establishing control over foreign territories and people.
@@ -1320,8 +1320,8 @@ sociology-62,non-math,sociology,D,False,D,D,True,True,1,179,0,0,3.08,1.2,"To det
 
 Comparing these definitions, socialization is the exact term for how humans acquire a sense of identity and become functioning members of society.
 
-Answer: D",False
-sociology-63,non-math,sociology,C,False,C,C,True,True,1,233,0,0,1.87,2.63,"Let's think step by step:
+Answer: D"
+sociology-63,non-math,sociology,C,False,C,C,True,True,1,233,0,0,1.87,2.63,False,"Let's think step by step:
 
 1. **Pre-testing a questionnaire** (also known as piloting) involves administering the draft questionnaire to a small sample of respondents before the actual main survey takes place.
 2. The primary purpose of a pre-test is to evaluate the effectiveness of the survey instrument, detect flaws, and ensure that respondents understand the questions as intended.
@@ -1332,8 +1332,8 @@ sociology-63,non-math,sociology,C,False,C,C,True,True,1,233,0,0,1.87,2.63,"Let's
    - D: Deciding which respondents to leave out of the final sample is determined by the sampling criteria, not by pre-testing the questionnaire.
 4. Therefore, option C is the correct reason for pre-testing a questionnaire.
 
-Answer: C",False
-sociology-76,non-math,sociology,C,False,C,C,True,True,1,315,0,0,0.99,3.14,"To determine the correct answer, let's look at the contributions of Carol Smart, a prominent feminist criminologist, to the sociology of crime and gender:
+Answer: C"
+sociology-76,non-math,sociology,C,False,C,C,True,True,1,315,0,0,0.99,3.14,False,"To determine the correct answer, let's look at the contributions of Carol Smart, a prominent feminist criminologist, to the sociology of crime and gender:
 
 1. **Carol Smart's work (such as *Women, Crime and Criminology*, 1976):** Smart was one of the key figures in challenging traditional, male-dominated criminological theories. She critiqued how female criminality was viewed through patriarchal lenses.
 2. **Analysis of options:**
@@ -1343,8 +1343,8 @@ sociology-76,non-math,sociology,C,False,C,C,True,True,1,315,0,0,0.99,3.14,"To de
 
 Therefore, the correct statement reflecting Smart's feminist perspective on female criminality is that women's criminal behaviour tended to reflect traditional gender roles.
 
-Answer: C",False
-sociology-126,non-math,sociology,C,False,C,C,True,True,1,254,0,0,3.4,2.17,"To determine the correct answer, let's break down Max Weber's definition of a ""class situation"":
+Answer: C"
+sociology-126,non-math,sociology,C,False,C,C,True,True,1,254,0,0,3.4,2.17,False,"To determine the correct answer, let's break down Max Weber's definition of a ""class situation"":
 
 1. **Weber's definition of class:** Unlike Karl Marx, who viewed class primarily in terms of the relations of production and exploitation (option A), Max Weber defined class in market terms. 
 2. **Economic resources and the market:** For Weber, a ""class situation"" essentially means an individual's or group's economic position in the marketplace (specifically concerning capital, goods, and labor). It is determined by the control over economic resources and skills that people can exchange in the market to gain income and life chances.
@@ -1354,16 +1354,16 @@ sociology-126,non-math,sociology,C,False,C,C,True,True,1,254,0,0,3.4,2.17,"To de
    - Option C accurately captures Weber's market-based definition of a class situation (position in the capital, product, and labor markets based on economic resources).
    - Option D describes Weber's concept of a ""status group"" (based on lifestyle and consumption), rather than a ""class situation"" (which is based on production and market economics).
 
-Answer: C",False
-sociology-134,non-math,sociology,B,False,B,B,True,True,1,146,0,0,0.55,2.76,"To determine the correct answer, let's break down the concepts:
+Answer: C"
+sociology-134,non-math,sociology,B,False,B,B,True,True,1,146,0,0,0.55,2.76,False,"To determine the correct answer, let's break down the concepts:
 
 1. **Snowball sampling** (or chain-referral sampling) is a sampling technique where existing study subjects recruit future subjects from among their acquaintances. 
 2. Because not every individual in the wider population has an equal or known chance of being selected (since it relies on social networks and referrals), it is classified as a **non-probability sampling** method.
 3. Probability sampling methods (such as simple random sampling, stratified sampling, and cluster sampling) require a known, non-zero probability of selection for each population member. 
 4. Therefore, snowballing is a type of non-probability sampling.
 
-Answer: B",False
-sociology-147,non-math,sociology,D,False,D,D,True,True,1,221,0,0,2.53,3.04,"To understand cultural restructuring, let's break down each option:
+Answer: B"
+sociology-147,non-math,sociology,D,False,D,D,True,True,1,221,0,0,2.53,3.04,False,"To understand cultural restructuring, let's break down each option:
 
 1. **Regenerating cities in economic decline (A):** Cultural restructuring often involves using culture (such as arts, museums, and entertainment districts) as a tool to revitalize post-industrial or economically depressed urban areas. This is a classic example of urban cultural policy.
 2. **Turning industrial landscapes into tourist attractions (B):** Often referred to as ""industrial heritage tourism,"" this practice converts old factories, mines, and shipyards into museums, parks, or cultural centers, which is a major component of cultural restructuring in former manufacturing regions.
@@ -1371,8 +1371,8 @@ sociology-147,non-math,sociology,D,False,D,D,True,True,1,221,0,0,2.53,3.04,"To u
 
 Since all three options accurately describe processes associated with cultural restructuring, the correct choice is ""all of the above.""
 
-Answer: D",False
-sociology-178,non-math,sociology,B,False,B,B,True,True,1,193,0,0,1.05,2.54,"To determine the correct term for Robert, Tanya, and their three children living together, let's analyze the options:
+Answer: D"
+sociology-178,non-math,sociology,B,False,B,B,True,True,1,193,0,0,1.05,2.54,False,"To determine the correct term for Robert, Tanya, and their three children living together, let's analyze the options:
 
 1. **A family of orientation**: This refers to the family into which a person is born or adopted, where they are children (their parents and siblings). 
 2. **A nuclear family**: This is a traditional family structure consisting of two parents (a husband and wife) and their children living together in one household.
@@ -1381,8 +1381,8 @@ sociology-178,non-math,sociology,B,False,B,B,True,True,1,193,0,0,1.05,2.54,"To d
 
 Robert and Tanya (married parents) living with their three children constitute a classic nuclear family.
 
-Answer: B",False
-sociology-199,non-math,sociology,B,False,B,B,True,True,1,304,0,0,1.21,2.29,"To determine the correct answer, let's analyze the human relations approach in management and organizational theory:
+Answer: B"
+sociology-199,non-math,sociology,B,False,B,B,True,True,1,304,0,0,1.21,2.29,False,"To determine the correct answer, let's analyze the human relations approach in management and organizational theory:
 
 1. **Background**: The human relations movement emerged in the 1930s (notably through the Hawthorne Studies conducted by Elton Mayo). It was a reaction against the traditional classical management approaches (like scientific management), which viewed workers largely as interchangeable parts of a machine driven primarily by economic incentives.
 2. **Core Focus**: The human relations approach shifted the focus toward the social needs of employees. It emphasized that productivity and efficiency are improved by addressing psychological and social factors, such as group dynamics, effective communication, participation in decision-making, leadership style, and overall job satisfaction.
@@ -1394,8 +1394,8 @@ sociology-199,non-math,sociology,B,False,B,B,True,True,1,304,0,0,1.21,2.29,"To d
 
 Therefore, the human relations approach emphasized teamwork, communication, and employee satisfaction.
 
-Answer: B",False
-world_religions-18,non-math,world_religions,D,False,A,D,False,True,1,293,0,0,1.53,2.45,"To find the correct answer, let's analyze the given options and the context of Jainism:
+Answer: B"
+world_religions-18,non-math,world_religions,D,False,A,D,False,True,1,293,0,0,1.53,2.45,False,"To find the correct answer, let's analyze the given options and the context of Jainism:
 
 1. **Jainism Sects**: The two main historical sects in Jainism are the **Svetambara** (""white-clad"") and the **Digambara** (""sky-clad"" or naked). 
 2. **Digambara Tradition**: The Digambara sect believes that complete nudity is essential for the highest spiritual state of renunciation and liberation (Moksha). Because of this strict requirement, they traditionally hold that women cannot achieve liberation in their present female birth and cannot become fully ordained monks (nuns in the same fully renunciate sense). Women in the Digambara tradition can take lesser vows and lead a life of partial or semi-renunciation, but they cannot attain the ultimate ascetic rank equivalent to male monks within that sect.
@@ -1404,8 +1404,8 @@ world_religions-18,non-math,world_religions,D,False,A,D,False,True,1,293,0,0,1.5
 
 Therefore, the Digambara sect is the one that historically restricts women to a life of semi-renunciation rather than full monastic initiation.
 
-Answer: D",False
-world_religions-30,non-math,world_religions,B,False,B,B,True,True,1,364,0,0,3.55,3.2,"To determine how the composition *Ludul Bel Nemequi* (""I will praise the Lord of wisdom"") portrays Marduk, let's break down the context and themes of the text:
+Answer: D"
+world_religions-30,non-math,world_religions,B,False,B,B,True,True,1,364,0,0,3.55,3.2,False,"To determine how the composition *Ludul Bel Nemequi* (""I will praise the Lord of wisdom"") portrays Marduk, let's break down the context and themes of the text:
 
 1. **Origin of the Text:** First, a minor historical note: *Ludul Bel Nemeqi* is actually a famous **Babylonian** poem (often called the ""Babylonian Job""), not Egyptian. It deals with the problem of the righteous sufferer.
 2. **Theme of Suffering and Recovery:** The protagonist, Shubshi-meshre-Shakkan, suffers immensely despite being pious, feeling that the gods (specifically Marduk) have abandoned him and subjected him to terrible wrath and punishment.
@@ -1418,8 +1418,8 @@ world_religions-30,non-math,world_religions,B,False,B,B,True,True,1,364,0,0,3.55
 
 Therefore, the poem portrays Marduk as wrathful in his punishment, yet ultimately merciful in his salvation.
 
-Answer: B",False
-world_religions-38,non-math,world_religions,A,False,A,A,True,True,1,255,0,0,1.45,1.77,"To find the correct answer, let's break down the clues given in the question:
+Answer: B"
+world_religions-38,non-math,world_religions,A,False,A,A,True,True,1,255,0,0,1.45,1.77,False,"To find the correct answer, let's break down the clues given in the question:
 1. **Eighth-century CE female poet**: The individual is historically recognized around the 8th century CE and is famous for her poetry.
 2. **Worshipped throughout many South Indian temples dedicated to Vishnu**: She is one of the twelve Alvars (Tamil poet-saints devoted to Lord Vishnu) and is revered as a saint, with shrines dedicated to her in almost all major Vishnu (Vaishnavite) temples in South India.
 
@@ -1431,8 +1431,8 @@ Looking at the options:
 
 Therefore, the correct poet-saint is Andal.
 
-Answer: A",False
-world_religions-42,non-math,world_religions,A,False,A,A,True,True,1,135,0,0,1.0,2.66,"To determine which leader the Bishop of Rome (the Pope) claimed to be the direct successor of, let's look at Catholic tradition and historical claims:
+Answer: A"
+world_religions-42,non-math,world_religions,A,False,A,A,True,True,1,135,0,0,1.0,2.66,False,"To determine which leader the Bishop of Rome (the Pope) claimed to be the direct successor of, let's look at Catholic tradition and historical claims:
 
 1. **Catholic Doctrine:** According to Catholic tradition, Jesus Christ appointed Simon Peter as the leader of the Apostles and the foundation of His Church. 
 2. **Role of Peter:** Peter is traditionally recognized as the very first Bishop of Rome and the first Pope.
@@ -1440,8 +1440,8 @@ world_religions-42,non-math,world_religions,A,False,A,A,True,True,1,135,0,0,1.0,
 
 Therefore, the Pope is claimed to be the direct successor of Peter.
 
-Answer: A",False
-world_religions-73,non-math,world_religions,A,False,A,A,True,True,1,190,0,0,3.75,1.56,"To find the central prayer in Jainism, let's evaluate the given options:
+Answer: A"
+world_religions-73,non-math,world_religions,A,False,A,A,True,True,1,190,0,0,3.75,1.56,False,"To find the central prayer in Jainism, let's evaluate the given options:
 
 1. **Namokar Mantra** (also known as Namaskara Mantra) is the most fundamental and central prayer in Jainism. In it, Jains pay obeisance (respect) to the Panch Parameshti: Arihants, Siddhas, Acharyas, Upadhyayas, and Sadhus (monks).
 2. **The Liberation Mantra** is not the standard name for this central prayer.
@@ -1450,8 +1450,8 @@ world_religions-73,non-math,world_religions,A,False,A,A,True,True,1,190,0,0,3.75
 
 Therefore, the correct name for the central prayer in Jainism is the Namokar Mantra.
 
-Answer: A",False
-world_religions-87,non-math,world_religions,A,False,A,A,True,True,1,186,0,0,1.26,1.07,"Let's break down the terms in the context of Jaina traditions:
+Answer: A"
+world_religions-87,non-math,world_religions,A,False,A,A,True,True,1,186,0,0,1.26,1.07,False,"Let's break down the terms in the context of Jaina traditions:
 
 1. **Paap**: In Jainism, *Paap* refers to demerit or bad karma, which is accumulated through harmful thoughts, words, and deeds (sinful actions).
 2. **Punya**: *Punya* refers to merit or good karma, accumulated through virtuous and compassionate actions.
@@ -1460,8 +1460,8 @@ world_religions-87,non-math,world_religions,A,False,A,A,True,True,1,186,0,0,1.26
 
 Therefore, ""bad karma"" is known as *Paap*.
 
-Answer: A",False
-world_religions-107,non-math,world_religions,C,False,C,C,True,True,1,197,0,0,4.09,3.58,"To determine which Christian denomination or movement features speaking in tongues (glossolalia) as a central and defining characteristic, let's evaluate the options:
+Answer: A"
+world_religions-107,non-math,world_religions,C,False,C,C,True,True,1,197,0,0,4.09,3.58,False,"To determine which Christian denomination or movement features speaking in tongues (glossolalia) as a central and defining characteristic, let's evaluate the options:
 
 - **A. Evangelicalism:** While some evangelicals practice speaking in tongues (especially within charismatic movements), it is not a defining feature of Evangelicalism as a whole.
 - **B. Pietism:** Pietism emphasizes personal devotion, Bible study, and pious living, but speaking in tongues is not its defining hallmark.
@@ -1470,8 +1470,8 @@ world_religions-107,non-math,world_religions,C,False,C,C,True,True,1,197,0,0,4.0
 
 Therefore, speaking in tongues is most famously and centrally a feature of Pentecostalism.
 
-Answer: C",False
-world_religions-114,non-math,world_religions,B,False,B,B,True,True,1,162,0,0,1.78,3.87,"To determine the correct term for ordained women in Buddhism, let's look at the options provided:
+Answer: C"
+world_religions-114,non-math,world_religions,B,False,B,B,True,True,1,162,0,0,1.78,3.87,False,"To determine the correct term for ordained women in Buddhism, let's look at the options provided:
 
 1. **Bhikshus**: This term refers to fully ordained male monks in Buddhism.
 2. **Bhikshunis**: This term refers to fully ordained female nuns in Buddhism.
@@ -1480,8 +1480,8 @@ world_religions-114,non-math,world_religions,B,False,B,B,True,True,1,162,0,0,1.7
 
 Since the question asks specifically for ordained women, the correct term is Bhikshunis.
 
-Answer: B",False
-world_religions-131,non-math,world_religions,D,False,D,D,True,True,1,186,0,0,3.62,2.56,"To determine which movement was founded by Mordechai Kaplan, let's look at each option:
+Answer: B"
+world_religions-131,non-math,world_religions,D,False,D,D,True,True,1,186,0,0,3.62,2.56,False,"To determine which movement was founded by Mordechai Kaplan, let's look at each option:
 
 * **A. Liberal Judaism:** This is a progressive Jewish movement, primarily associated with the UK (similar to Reform Judaism), but it was not founded by Kaplan.
 * **B. Reform Judaism:** This movement originated in Germany in the 19th century and was not founded by Mordechai Kaplan.
@@ -1490,8 +1490,8 @@ world_religions-131,non-math,world_religions,D,False,D,D,True,True,1,186,0,0,3.6
 
 Therefore, Mordechai Kaplan founded Reconstructionist Judaism.
 
-Answer: D",False
-world_religions-155,non-math,world_religions,D,False,D,D,True,True,1,175,0,0,2.0,2.1,"To determine the correct meaning of the term ""matsuri"":
+Answer: D"
+world_religions-155,non-math,world_religions,D,False,D,D,True,True,1,175,0,0,2.0,2.1,False,"To determine the correct meaning of the term ""matsuri"":
 
 1. Analyze the Japanese term: ""Matsuri"" (祭り) is a Japanese word that translates to a festival or holiday. 
 2. In the context of Japanese culture and Shinto, matsuri are traditional festivals that often involve processions, music, food, and celebrations centered around local shrines or temples, usually described in English as ""festivals"" or ""grand festivals.""
@@ -1501,8 +1501,8 @@ world_religions-155,non-math,world_religions,D,False,D,D,True,True,1,175,0,0,2.0
    - C. Rituals (While matsuri have ritualistic elements, the direct translation and primary meaning is festival)
    - D. Grand festivals (Best captures the scale and definition of traditional matsuri)
 
-Answer: D",False
-high_school_government_and_politics-10,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,250,0,0,3.71,3.46,"To determine who would most likely be accused of influence peddling, let's analyze the definition of the term:
+Answer: D"
+high_school_government_and_politics-10,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,250,0,0,3.71,3.46,False,"To determine who would most likely be accused of influence peddling, let's analyze the definition of the term:
 
 * **Influence peddling** refers to the illegal or unethical use of one's influence in government or connections with public officials to obtain favors or preferential treatment, usually in exchange for money, power, or other benefits. It often involves former government officials capitalizing on their insider access and relationships to help outside entities (like foreign governments or corporations) influence policy.
 
@@ -1512,8 +1512,8 @@ Now let's evaluate each option:
 * **C:** Researching candidates before voting is the standard behavior of an informed citizen.
 * **D:** An official leaving the State Department (where they gained insider knowledge, expertise, and governmental connections) to work as a *paid consultant to foreign governments* fits the exact definition of influence peddling, as they are selling access and influence derived from their former public office.
 
-Answer: D",False
-high_school_government_and_politics-19,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,275,0,0,1.22,3.43,"To determine why the opinions of congressional committees often fail to accurately mirror public opinion, let's analyze the nature of congressional committees:
+Answer: D"
+high_school_government_and_politics-19,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,275,0,0,1.22,3.43,False,"To determine why the opinions of congressional committees often fail to accurately mirror public opinion, let's analyze the nature of congressional committees:
 
 1. **Composition of Committees:** Members of Congress often seek assignments on committees that directly affect their home districts or states. For example, a representative from a major agricultural state is much more likely to seek a spot on the Agriculture Committee, and a senator from a state with heavy oil and gas interests might seek a spot on the Energy and Natural Resources Committee.
 2. **Overrepresentation:** Because members self-select onto these committees based on their regional or economic interests, the resulting committee membership disproportionately represents specific, localized economic or social groups rather than the diverse national public. 
@@ -1523,8 +1523,8 @@ high_school_government_and_politics-19,non-math,high_school_government_and_polit
    * **C** is factually incorrect; the majority party holds the majority of seats and chairs on all committees.
    * **D** mentions lobbyists, but the fundamental structural reason committees diverge from public opinion is their self-selected membership representing specialized constituencies.
 
-Answer: A",False
-high_school_government_and_politics-80,non-math,high_school_government_and_politics,B,False,B,B,True,True,1,278,0,0,2.75,1.25,"To determine the correct statement about the leadership of the two major political parties in the United States, let's evaluate each option:
+Answer: A"
+high_school_government_and_politics-80,non-math,high_school_government_and_politics,B,False,B,B,True,True,1,278,0,0,2.75,1.25,False,"To determine the correct statement about the leadership of the two major political parties in the United States, let's evaluate each option:
 
 * **A. The national party organization controls all facets of party activity throughout the country.** This is incorrect. American political parties are notoriously decentralized. The national committee does not have hierarchical control over state and local party organizations.
 * **B. Party leadership is dispersed among numerous officials at the national, state, and local levels.** This is accurate. Because of the federal system and the decentralized nature of American politics, power is shared and dispersed among national committees, state party chairs, local organizations, and elected officials at various levels.
@@ -1533,8 +1533,8 @@ high_school_government_and_politics-80,non-math,high_school_government_and_polit
 
 Therefore, statement B correctly describes the decentralized and dispersed nature of party leadership in the United States.
 
-Answer: B",False
-high_school_government_and_politics-87,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,151,0,0,2.69,2.02,"To determine which right protects flag burning, let's consider the relevant legal precedent in United States constitutional law:
+Answer: B"
+high_school_government_and_politics-87,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,151,0,0,2.69,2.02,False,"To determine which right protects flag burning, let's consider the relevant legal precedent in United States constitutional law:
 
 1. **The Act:** Burning the American flag is a form of political expression and symbolic protest.
 2. **The Supreme Court Ruling:** In the landmark Supreme Court case *Texas v. Johnson* (1989), the Court ruled that flag burning is protected under the First Amendment.
@@ -1542,8 +1542,8 @@ high_school_government_and_politics-87,non-math,high_school_government_and_polit
 
 Therefore, a constitutional amendment would be required to ban flag burning because it is currently protected as free speech.
 
-Answer: D",False
-high_school_government_and_politics-107,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,168,0,0,0.96,2.51,"To determine the correct answer, let's examine each option:
+Answer: D"
+high_school_government_and_politics-107,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,168,0,0,0.96,2.51,False,"To determine the correct answer, let's examine each option:
 
 1. **Gerrymandering** is the practice of drawing the boundaries of electoral districts in a way that gives one political party an unfair advantage over its rivals.
 2. **Pork-barrel legislation** refers to the appropriation of government spending for localized projects secured solely or primarily to bring money to a representative's district.
@@ -1552,8 +1552,8 @@ high_school_government_and_politics-107,non-math,high_school_government_and_poli
 
 The ability of members of Congress to mail letters to constituents at the government's expense is precisely defined as the franking privilege.
 
-Answer: D",False
-high_school_government_and_politics-125,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,270,0,0,3.41,3.79,"To determine which of the options is NOT specifically mentioned in the United States Constitution, let's review each one:
+Answer: D"
+high_school_government_and_politics-125,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,270,0,0,3.41,3.79,False,"To determine which of the options is NOT specifically mentioned in the United States Constitution, let's review each one:
 
 * **A. Judicial review:** This is the power of the courts to declare acts of the legislative and executive branches unconstitutional. While it is a foundational principle of the U.S. legal system established by the Supreme Court case *Marbury v. Madison* (1803), it is **not** explicitly mentioned in the text of the Constitution.
 * **B. The national census:** Article I, Section 2 of the Constitution explicitly mandates a decennial census (""enumeration shall be made within three years after the first meeting of the Congress of the United States, and within every subsequent term of ten years"") for the purpose of apportioning representatives.
@@ -1562,8 +1562,8 @@ high_school_government_and_politics-125,non-math,high_school_government_and_poli
 
 Therefore, judicial review is the correct answer as it is not specifically mentioned in the Constitution.
 
-Answer: A",False
-high_school_government_and_politics-142,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,353,0,0,2.61,1.88,"To determine why the line-item veto was ruled unconstitutional, let's break down how the line-item veto worked and the Supreme Court's ruling in *Clinton v. City of New York* (1998).
+Answer: A"
+high_school_government_and_politics-142,non-math,high_school_government_and_politics,A,False,A,A,True,True,1,353,0,0,2.61,1.88,False,"To determine why the line-item veto was ruled unconstitutional, let's break down how the line-item veto worked and the Supreme Court's ruling in *Clinton v. City of New York* (1998).
 
 1. **What was the line-item veto?** Passed by Congress in 1996, the Line Item Veto Act allowed the President to selectively veto (or ""cancel"") individual provisions—specifically, new spending and certain tax benefits—passed in appropriations bills without having to veto the entire bill.
 2. **Constitutional Process:** Article I, Section 7 of the Constitution outlines the precise steps for how a bill becomes a law (the Presentment Clause). It requires the President to either approve an entire bill by signing it or reject the entire bill by returning it with objections to Congress. 
@@ -1575,8 +1575,8 @@ Looking at the options:
 - **C** is incorrect because states were not involved.
 - **D** is incorrect because it empowered the President, not Congress, and involved executive altering of legislation, not nullifying executive actions.
 
-Answer: A",False
-high_school_government_and_politics-146,non-math,high_school_government_and_politics,D,False,C,B,False,False,1,601,0,0,3.45,5.65,"To determine why failed felony prosecutions at the state level are sometimes retried at the federal level, let's analyze the legal concept involved:
+Answer: A"
+high_school_government_and_politics-146,non-math,high_school_government_and_politics,D,False,C,B,False,False,1,601,0,0,3.45,5.65,False,"To determine why failed felony prosecutions at the state level are sometimes retried at the federal level, let's analyze the legal concept involved:
 
 1. **Dual Sovereignty Doctrine**: The United States has a federal system of government where both the state and federal governments are separate sovereigns. Each has its own set of laws.
 2. **Double Jeopardy ($5^{\text{th}}$ Amendment)**: The Double Jeopardy Clause of the U.S. Constitution protects a person from being prosecuted twice *by the same sovereign* for the same offense. 
@@ -1597,8 +1597,8 @@ Wait, let's look at standard multiple-choice questions from American Government 
 
 Therefore, the correct contextual fit among the choices explaining this constitutional nuance is related to how the dual sovereignty exception operates regarding the double jeopardy provision.
 
-Answer: B",False
-high_school_government_and_politics-171,non-math,high_school_government_and_politics,B,False,B,B,True,True,1,283,0,0,3.45,3.19,"To determine which option best describes a block grant, let's analyze the characteristics of block grants in the context of government funding:
+Answer: B"
+high_school_government_and_politics-171,non-math,high_school_government_and_politics,B,False,B,B,True,True,1,283,0,0,3.45,3.19,False,"To determine which option best describes a block grant, let's analyze the characteristics of block grants in the context of government funding:
 
 1. **What is a block grant?** Block grants are federal grants given to state or local governments. 
 2. **What are the characteristics?** Unlike categorical grants (which are restricted to very specific, narrowly defined purposes), block grants are provided with relatively few restrictions, allowing recipient governments the flexibility to use the funds for broad, general-purpose programs (such as community development, social services, or law enforcement).
@@ -1609,8 +1609,8 @@ Let's evaluate the choices:
 * **C.** Funds distributed among states according to a set formula - While some block grants may use formulas, this describes the *distribution method* rather than the defining nature (flexibility and purpose) of a block grant as well as option B does. (Also, categorical grants can use formulas too).
 * **D.** Money that can only be used for a specific purpose - Incorrect (this describes a categorical grant, which is the opposite of a block grant).
 
-Answer: B",False
-high_school_government_and_politics-177,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,394,0,0,3.57,2.31,"To determine which option CANNOT limit the influence of the federal courts, let's analyze the constitutional powers and limitations regarding the federal judiciary in the United States:
+Answer: B"
+high_school_government_and_politics-177,non-math,high_school_government_and_politics,D,False,D,D,True,True,1,394,0,0,3.57,2.31,False,"To determine which option CANNOT limit the influence of the federal courts, let's analyze the constitutional powers and limitations regarding the federal judiciary in the United States:
 
 1. **A constitutional amendment (Option A)**: If the Supreme Court or federal courts make a ruling based on the Constitution that the public or lawmakers disagree with, a constitutional amendment can be passed (by a two-thirds vote in Congress and ratification by three-fourths of the states) to effectively overrule the court's decision. This is a recognized check on the judiciary.
 2. **The impeachment of a federal judge (Option B)**: Under Article II, Section 4 of the Constitution, federal judges can be impeached by the House of Representatives and convicted by the Senate for ""Treason, Bribery, or other high Crimes and Misdemeanors."" This is a direct constitutional check on the judiciary.
@@ -1619,4 +1619,4 @@ high_school_government_and_politics-177,non-math,high_school_government_and_poli
 
 Therefore, a national election recalling an unpopular judge does not exist in the U.S. federal system and CANNOT limit the influence of federal courts.
 
-Answer: D",False
+Answer: D"
