@@ -598,7 +598,7 @@ save_part(["expB_results.csv", "expB_summary.csv", "expB_plan_vs_execution.png"]
 #
 # **Scoring** (same rule as the project): the final answer cites a control from the subdomain that holds the answer.
 #
-# > **Presenter script:** In my project, CoT already added nothing measurable. Here I test it properly, and
+# > **Presenter script:** In my project, the CoT prompt was no more accurate than simpler prompts. Here I test it properly, and
 # > measure what it costs.
 
 # %% [core_nca_load]
