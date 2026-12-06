@@ -691,6 +691,45 @@ _share = (dfA.thought_tokens_direct > 0).mean() * 100
 print(f"Direct answers in Part A that used any hidden thinking: {_share:.0f}%")
 save_part(["thinking_tokens.csv"], "hidden thinking tokens")
 
+# %% [markdown]
+# ### Control test: is "0 hidden thinking tokens" a real reading?
+#
+# The table above reports 0 hidden thinking tokens at `minimal`. To check that this is a real reading and not a missing
+# field, the same GSM8K problem (gsm8k-1158, correct answer 7,300) was asked twice with the direct prompt and no cache,
+# once at `minimal` and once at `high`, printing the raw `thoughts_token_count`. Result of the run on 6 Dec 2026:
+#
+# | Thinking level | `thoughts_token_count` (raw) | Answer tokens | Answer | Time |
+# |---|---|---|---|---|
+# | MINIMAL | `None` (no thinking reported) | 5 | 33,400 (wrong) | 0.9 s |
+# | HIGH | **323** | 4 | **7,300 (correct)** | 1.1 s |
+#
+# So when the model thinks, the API reports it, and at `minimal` it did not think. At `high` the "direct" answer is
+# still 4 visible tokens, but 323 hidden tokens of reasoning came first: chain of thought moved inside the model.
+# (In the main run, the cached `minimal` answer to this problem was 409,400: at the default temperature a wrong answer can
+# change from call to call, which is why every answer is cached.)
+#
+# The cell is off by default because it makes 2 new calls that are not cached. Set `RUN_THINKING_CONTROL = True` to repeat it.
+
+# %% [thinking_control]
+RUN_THINKING_CONTROL = False
+if RUN_THINKING_CONTROL:
+    it = next(x for x in GSM if x["id"] == "gsm8k-1158")
+    prompt = DIRECT_NUM.format(question=it["question"])
+    for level in ("MINIMAL", "HIGH"):
+        t0 = time.time()
+        r = client.models.generate_content(
+            model=MODEL, contents=prompt,
+            config=types.GenerateContentConfig(
+                thinking_config=types.ThinkingConfig(thinking_level=getattr(types.ThinkingLevel, level))))
+        u = r.usage_metadata
+        print(f"{level:8} | thoughts_token_count (raw) = {u.thoughts_token_count!r:6} | "
+              f"answer tokens = {u.candidates_token_count} | answer = {r.text.strip()!r} | "
+              f"{time.time() - t0:.1f}s | correct = {it['gold']:g}")
+        time.sleep(SECONDS_BETWEEN_CALLS)
+else:
+    print("Control test skipped (2 uncached calls). Recorded result: MINIMAL -> None thinking tokens, answer 33400 (wrong); "
+          "HIGH -> 323 thinking tokens, answer 7300 (correct).")
+
 # %% [core_export]
 # ---------------- Save this run's results to GitHub ----------------
 json.dump({"run_id": RUN_ID, "model": MODEL, "thinking_level": THINKING_ACTIVE[0] or "model default",
